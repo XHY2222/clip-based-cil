@@ -1,0 +1,6 @@
+results/route3/cifar224/cls_E_full_sh0.05.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method full --shrink 0.05
+results/route3/cifar224/cls_E_full_sh0.2.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method full --shrink 0.2
+results/route3/cifar224/cls_E_full_sh1.0.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method full --shrink 1.0
+results/route3/imagenetr/cls_E_full_sh0.05.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method full --shrink 0.05
+results/route3/imagenetr/cls_E_full_sh0.2.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method full --shrink 0.2
+results/route3/imagenetr/cls_E_full_sh1.0.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method full --shrink 1.0

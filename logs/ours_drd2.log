@@ -1,0 +1,8 @@
+6 jobs, 6 slots
+done rc=0 results/ours_drd/cifar224_G1_drd_conf.json
+done rc=0 results/ours_drd/cifar224_G3_drd_conf_auto.json
+done rc=0 results/ours_drd/cifar224_G2_drd_auto.json
+done rc=0 results/ours_drd/imagenetr_G1_drd_conf.json
+done rc=0 results/ours_drd/imagenetr_G2_drd_auto.json
+done rc=0 results/ours_drd/imagenetr_G3_drd_conf_auto.json
+ALL DONE

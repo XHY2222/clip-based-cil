@@ -1,0 +1,66 @@
+results/imr/full.json --dataset imagenet-r --method full
+results/imr/diag.json --dataset imagenet-r --method diag
+results/imr/mean.json --dataset imagenet-r --method mean
+results/imr/shared.json --dataset imagenet-r --method shared
+results/imr/uniform_B1024.json --dataset imagenet-r --method uniform --budget 1024
+results/imr/uniformb2_B1024.json --dataset imagenet-r --method uniform --budget 1024 --b_fixed 2
+results/imr/uniformb4_B1024.json --dataset imagenet-r --method uniform --budget 1024 --b_fixed 4
+results/imr/uniformb8_B1024.json --dataset imagenet-r --method uniform --budget 1024 --b_fixed 8
+results/imr/drd_a0_B1024.json --dataset imagenet-r --method drd --budget 1024 --alpha 0
+results/imr/drd_a0_cls_B1024.json --dataset imagenet-r --method drd --budget 1024 --alpha 0 --alloc_scope class
+results/imr/drd_a0_b8_B1024.json --dataset imagenet-r --method drd --budget 1024 --alpha 0 --b_fixed 8
+results/imr/drd_a0_nores_B1024.json --dataset imagenet-r --method drd --budget 1024 --alpha 0 --resid 0 --eps 1e-4
+results/imr/drd_text_a2_B1024.json --dataset imagenet-r --method drd --budget 1024 --alpha 2
+results/imr/drd_text_a10_B1024.json --dataset imagenet-r --method drd --budget 1024 --alpha 10
+results/imr/drd_lda_a10_B1024.json --dataset imagenet-r --method drd --budget 1024 --alpha 10 --wdir lda
+results/imr/drd_md_a10_B1024.json --dataset imagenet-r --method drd --budget 1024 --alpha 10 --wdir meandiff
+results/imr/uniform_B2048.json --dataset imagenet-r --method uniform --budget 2048
+results/imr/uniformb2_B2048.json --dataset imagenet-r --method uniform --budget 2048 --b_fixed 2
+results/imr/uniformb4_B2048.json --dataset imagenet-r --method uniform --budget 2048 --b_fixed 4
+results/imr/uniformb8_B2048.json --dataset imagenet-r --method uniform --budget 2048 --b_fixed 8
+results/imr/drd_a0_B2048.json --dataset imagenet-r --method drd --budget 2048 --alpha 0
+results/imr/drd_a0_cls_B2048.json --dataset imagenet-r --method drd --budget 2048 --alpha 0 --alloc_scope class
+results/imr/drd_a0_b8_B2048.json --dataset imagenet-r --method drd --budget 2048 --alpha 0 --b_fixed 8
+results/imr/drd_a0_nores_B2048.json --dataset imagenet-r --method drd --budget 2048 --alpha 0 --resid 0 --eps 1e-4
+results/imr/drd_text_a2_B2048.json --dataset imagenet-r --method drd --budget 2048 --alpha 2
+results/imr/drd_text_a10_B2048.json --dataset imagenet-r --method drd --budget 2048 --alpha 10
+results/imr/drd_lda_a10_B2048.json --dataset imagenet-r --method drd --budget 2048 --alpha 10 --wdir lda
+results/imr/drd_md_a10_B2048.json --dataset imagenet-r --method drd --budget 2048 --alpha 10 --wdir meandiff
+results/imr/uniform_B4096.json --dataset imagenet-r --method uniform --budget 4096
+results/imr/uniformb2_B4096.json --dataset imagenet-r --method uniform --budget 4096 --b_fixed 2
+results/imr/uniformb4_B4096.json --dataset imagenet-r --method uniform --budget 4096 --b_fixed 4
+results/imr/uniformb8_B4096.json --dataset imagenet-r --method uniform --budget 4096 --b_fixed 8
+results/imr/drd_a0_B4096.json --dataset imagenet-r --method drd --budget 4096 --alpha 0
+results/imr/drd_a0_cls_B4096.json --dataset imagenet-r --method drd --budget 4096 --alpha 0 --alloc_scope class
+results/imr/drd_a0_b8_B4096.json --dataset imagenet-r --method drd --budget 4096 --alpha 0 --b_fixed 8
+results/imr/drd_a0_nores_B4096.json --dataset imagenet-r --method drd --budget 4096 --alpha 0 --resid 0 --eps 1e-4
+results/imr/drd_text_a2_B4096.json --dataset imagenet-r --method drd --budget 4096 --alpha 2
+results/imr/drd_text_a10_B4096.json --dataset imagenet-r --method drd --budget 4096 --alpha 10
+results/imr/drd_lda_a10_B4096.json --dataset imagenet-r --method drd --budget 4096 --alpha 10 --wdir lda
+results/imr/drd_md_a10_B4096.json --dataset imagenet-r --method drd --budget 4096 --alpha 10 --wdir meandiff
+results/imr/uniform_B8192.json --dataset imagenet-r --method uniform --budget 8192
+results/imr/uniformb2_B8192.json --dataset imagenet-r --method uniform --budget 8192 --b_fixed 2
+results/imr/uniformb4_B8192.json --dataset imagenet-r --method uniform --budget 8192 --b_fixed 4
+results/imr/uniformb8_B8192.json --dataset imagenet-r --method uniform --budget 8192 --b_fixed 8
+results/imr/drd_a0_B8192.json --dataset imagenet-r --method drd --budget 8192 --alpha 0
+results/imr/drd_a0_cls_B8192.json --dataset imagenet-r --method drd --budget 8192 --alpha 0 --alloc_scope class
+results/imr/drd_a0_b8_B8192.json --dataset imagenet-r --method drd --budget 8192 --alpha 0 --b_fixed 8
+results/imr/drd_a0_nores_B8192.json --dataset imagenet-r --method drd --budget 8192 --alpha 0 --resid 0 --eps 1e-4
+results/imr/drd_text_a2_B8192.json --dataset imagenet-r --method drd --budget 8192 --alpha 2
+results/imr/drd_text_a10_B8192.json --dataset imagenet-r --method drd --budget 8192 --alpha 10
+results/imr/drd_lda_a10_B8192.json --dataset imagenet-r --method drd --budget 8192 --alpha 10 --wdir lda
+results/imr/drd_md_a10_B8192.json --dataset imagenet-r --method drd --budget 8192 --alpha 10 --wdir meandiff
+results/imr/uniform_B16384.json --dataset imagenet-r --method uniform --budget 16384
+results/imr/uniformb2_B16384.json --dataset imagenet-r --method uniform --budget 16384 --b_fixed 2
+results/imr/uniformb4_B16384.json --dataset imagenet-r --method uniform --budget 16384 --b_fixed 4
+results/imr/uniformb8_B16384.json --dataset imagenet-r --method uniform --budget 16384 --b_fixed 8
+results/imr/drd_a0_B16384.json --dataset imagenet-r --method drd --budget 16384 --alpha 0
+results/imr/drd_a0_cls_B16384.json --dataset imagenet-r --method drd --budget 16384 --alpha 0 --alloc_scope class
+results/imr/drd_a0_b8_B16384.json --dataset imagenet-r --method drd --budget 16384 --alpha 0 --b_fixed 8
+results/imr/drd_a0_nores_B16384.json --dataset imagenet-r --method drd --budget 16384 --alpha 0 --resid 0 --eps 1e-4
+results/imr/drd_text_a2_B16384.json --dataset imagenet-r --method drd --budget 16384 --alpha 2
+results/imr/drd_text_a10_B16384.json --dataset imagenet-r --method drd --budget 16384 --alpha 10
+results/imr/drd_lda_a10_B16384.json --dataset imagenet-r --method drd --budget 16384 --alpha 10 --wdir lda
+results/imr/drd_md_a10_B16384.json --dataset imagenet-r --method drd --budget 16384 --alpha 10 --wdir meandiff
+results/imr/full_ep200.json --dataset imagenet-r --method full --epochs 200
+results/imr/drd_a0_B2048_ep200.json --dataset imagenet-r --method drd --budget 2048 --alpha 0 --epochs 200

@@ -1,0 +1,50 @@
+{
+ "cifar224|2048": {
+  "prompt": "e3_lr1e-2",
+  "key": "B2048_a0.1_Tv0.3_Tt0.32_g0.5",
+  "val_final": 82.74,
+  "val_avg": 88.87272298336029
+ },
+ "cifar224|4096": {
+  "prompt": "e3_lr1e-2",
+  "key": "B4096_a0.1_Tv1.5_Tt0.4_g0.1",
+  "val_final": 82.92,
+  "val_avg": 89.06340658664703
+ },
+ "cifar224|8192": {
+  "prompt": "e3_lr1e-2",
+  "key": "B8192_a0.1_Tv1.5_Tt0.4_g0.1",
+  "val_final": 83.44,
+  "val_avg": 89.18936669826508
+ },
+ "cifar224|full": {
+  "prompt": "e3_lr1e-2",
+  "key": "Bfull_a0.5_Tv0.45_Tt0.32_g0.3",
+  "val_final": 84.8,
+  "val_avg": 90.01816034317017
+ },
+ "imagenetr|2048": {
+  "prompt": "e3_lr1e-2",
+  "key": "B2048_a0.05_Tv0.45_Tt0.4_g0.7",
+  "val_final": 84.6,
+  "val_avg": 88.78339648246765
+ },
+ "imagenetr|4096": {
+  "prompt": "e3_lr1e-2",
+  "key": "B4096_a0.1_Tv1.0_Tt0.25_g0.5",
+  "val_final": 84.89,
+  "val_avg": 89.27079677581787
+ },
+ "imagenetr|8192": {
+  "prompt": "e3_lr1e-2",
+  "key": "B8192_a0.05_Tv1.0_Tt0.32_g0.5",
+  "val_final": 84.64,
+  "val_avg": 89.13618385791779
+ },
+ "imagenetr|full": {
+  "prompt": "e5_lr5e-3",
+  "key": "Bfull_a0.1_Tv1.0_Tt0.25_g0.5",
+  "val_final": 85.14,
+  "val_avg": 89.42652642726898
+ }
+}

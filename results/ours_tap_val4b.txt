@@ -1,0 +1,4 @@
+results/ours_tap/val4_cifar224_e3_lr1e-2_bmu16.json --dataset cifar224 --val 1 --prompt_epochs 3 --lr_p 1e-2 --budgets 2048,4096,8192 --b_mu 16
+results/ours_tap/val4_cifar224_e3_lr1e-2_bmu16_nores.json --dataset cifar224 --val 1 --prompt_epochs 3 --lr_p 1e-2 --budgets 2048,4096,8192 --b_mu 16 --resid 0
+results/ours_tap/val4_imagenetr_e3_lr1e-2_bmu16.json --dataset imagenetr --val 1 --prompt_epochs 3 --lr_p 1e-2 --budgets 2048,4096,8192 --b_mu 16
+results/ours_tap/val4_imagenetr_e3_lr1e-2_bmu16_nores.json --dataset imagenetr --val 1 --prompt_epochs 3 --lr_p 1e-2 --budgets 2048,4096,8192 --b_mu 16 --resid 0

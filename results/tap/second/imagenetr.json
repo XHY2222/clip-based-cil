@@ -1,0 +1,86 @@
+{
+ "dataset": "imagenetr",
+ "protocol": "second",
+ "config": {
+  "dataset": "imagenetr",
+  "protocol": "second",
+  "class_order_seed": 1993,
+  "torch_seed": 1,
+  "increments": [
+   100,
+   20,
+   20,
+   20,
+   20,
+   20
+  ],
+  "total_class_num": 200,
+  "templates": [
+   "itap of a {}.",
+   "a bad photo of the {}.",
+   "a origami {}.",
+   "a photo of the large {}.",
+   "a {} in a video game.",
+   "art of the {}.",
+   "a photo of the small {}."
+  ],
+  "batch_size": 128,
+  "covariance_reg": 0.001,
+  "gda_qda_shrinkage": 0.1,
+  "clip_poe_gamma": 0.475,
+  "clip_poe_gda_temperature": 0.4,
+  "clip_poe_text_temperature": 0.32,
+  "clip_poe_logit_scale": 100.0,
+  "template_weight_strength": 1.0,
+  "template_weight_epochs": 3,
+  "template_weight_lr": 0.03,
+  "template_weight_entropy": 0.0033333333333333335
+ },
+ "stages": [
+  {
+   "task": 0,
+   "seen_classes": 100,
+   "top1": 87.3,
+   "correct": 2606,
+   "total": 2985
+  },
+  {
+   "task": 1,
+   "seen_classes": 120,
+   "top1": 86.34,
+   "correct": 3147,
+   "total": 3645
+  },
+  {
+   "task": 2,
+   "seen_classes": 140,
+   "top1": 85.57,
+   "correct": 3606,
+   "total": 4214
+  },
+  {
+   "task": 3,
+   "seen_classes": 160,
+   "top1": 84.79,
+   "correct": 4191,
+   "total": 4943
+  },
+  {
+   "task": 4,
+   "seen_classes": 180,
+   "top1": 83.93,
+   "correct": 4550,
+   "total": 5421
+  },
+  {
+   "task": 5,
+   "seen_classes": 200,
+   "top1": 83.28,
+   "correct": 4997,
+   "total": 6000
+  }
+ ],
+ "complete": true,
+ "average_accuracy": 85.20166666666667,
+ "final_accuracy": 83.28
+}

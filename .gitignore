@@ -1,0 +1,14 @@
+# Datasets are excluded at the user's request.
+/data/
+# Feature tensors are preserved as a GitHub Release asset.
+/features/
+# Large pretrained model weights stay on the server.
+/models/**/*.bin
+/models/**/*.safetensors
+/models/**/*.pt
+/models/**/*.pth
+/models/**/*.ckpt
+# Original bytecode and nested Git metadata are in snapshot-metadata.tar.gz.
+__pycache__/
+*.pyc
+.DS_Store

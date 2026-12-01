@@ -1,0 +1,8 @@
+results/ours_tap/val8_cifar224_deep_n5_e3_lr1e-2.json --dataset cifar224 --val 1 --comp whiten --shared_rank 32 --budgets 2048,4096,8192,16384,32768,full --deep 1 --n_prompt 5 --prompt_epochs 3 --lr_p 1e-2
+results/ours_tap/val8_cifar224_deep_n10_e3_lr5e-3.json --dataset cifar224 --val 1 --comp whiten --shared_rank 32 --budgets 2048,4096,8192,16384,32768,full --deep 1 --n_prompt 10 --prompt_epochs 3 --lr_p 5e-3
+results/ours_tap/val8_cifar224_deep_n10_e5_lr1e-2.json --dataset cifar224 --val 1 --comp whiten --shared_rank 32 --budgets 2048,4096,8192,16384,32768,full --deep 1 --n_prompt 10 --prompt_epochs 5 --lr_p 1e-2
+results/ours_tap/val8_cifar224_shal_n20_e5_lr1e-2.json --dataset cifar224 --val 1 --comp whiten --shared_rank 32 --budgets 2048,4096,8192,16384,32768,full --n_prompt 20 --prompt_epochs 5 --lr_p 1e-2
+results/ours_tap/val8_imagenetr_deep_n5_e3_lr1e-2.json --dataset imagenetr --val 1 --comp lowrank --tw 1 --budgets 2048,4096,8192,16384,32768,full --deep 1 --n_prompt 5 --prompt_epochs 3 --lr_p 1e-2
+results/ours_tap/val8_imagenetr_deep_n10_e3_lr5e-3.json --dataset imagenetr --val 1 --comp lowrank --tw 1 --budgets 2048,4096,8192,16384,32768,full --deep 1 --n_prompt 10 --prompt_epochs 3 --lr_p 5e-3
+results/ours_tap/val8_imagenetr_deep_n10_e5_lr1e-2.json --dataset imagenetr --val 1 --comp lowrank --tw 1 --budgets 2048,4096,8192,16384,32768,full --deep 1 --n_prompt 10 --prompt_epochs 5 --lr_p 1e-2
+results/ours_tap/val8_imagenetr_shal_n20_e5_lr1e-2.json --dataset imagenetr --val 1 --comp lowrank --tw 1 --budgets 2048,4096,8192,16384,32768,full --n_prompt 20 --prompt_epochs 5 --lr_p 1e-2

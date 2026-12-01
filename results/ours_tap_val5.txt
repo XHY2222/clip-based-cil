@@ -1,0 +1,4 @@
+results/ours_tap/val5_cifar224_e3_lr1e-2_res.json --dataset cifar224 --val 1 --prompt_epochs 3 --lr_p 1e-2 --budgets 16384,32768,65536
+results/ours_tap/val5_cifar224_e3_lr1e-2_nores.json --dataset cifar224 --val 1 --prompt_epochs 3 --lr_p 1e-2 --budgets 16384,32768,65536 --resid 0
+results/ours_tap/val5_imagenetr_e3_lr1e-2_res.json --dataset imagenetr --val 1 --prompt_epochs 3 --lr_p 1e-2 --budgets 16384,32768,65536
+results/ours_tap/val5_imagenetr_e3_lr1e-2_nores.json --dataset imagenetr --val 1 --prompt_epochs 3 --lr_p 1e-2 --budgets 16384,32768,65536 --resid 0

@@ -1,0 +1,201 @@
+{
+  "scope": "Packaging validation; the 18 full benchmark evaluations were not rerun.",
+  "configurations": 18,
+  "source": "Final local TAP runs selected for the manuscript, not historical search-only configurations.",
+  "source_implementation_sha256": {
+    "models/beta.py": "cd2685c13076842fa22d730f8aca5e4e4ddadde88002a72eba7a63ca73f70acf",
+    "models/beta_clip_poe.py": "8e48257e01520c747c78e0495fad63e94a15d1d4ba86bd957b717a87295274a8",
+    "models/beta_template_weight_poe.py": "638145c18fe67b9c6cb31b6de7b7c98d78d35963f6d1a1988bdc1dddcdbccc41",
+    "utils/data_manager.py": "b75d4ebb95cd0c92441213108ccffee55ccb129cabef58985cd26ac5aed3b0bf",
+    "utils/data.py": "e7cefae79ec2a8b359d22f3c02e401b3a07d16d98becc54789209c709657d5ac"
+  },
+  "numerical_parity": {
+    "description": "Original and compact implementations compared on two synthetic tasks per configuration: statistics, mixed covariances, precision, log determinants, learned template weights, text centers, and fused scores. All differences were zero on CPU.",
+    "results": [
+      {
+        "config": "configs/b0/aircraft.json",
+        "tasks": 2,
+        "max_abs_difference": 0
+      },
+      {
+        "config": "configs/b0/cars.json",
+        "tasks": 2,
+        "max_abs_difference": 0
+      },
+      {
+        "config": "configs/b0/cifar224.json",
+        "tasks": 2,
+        "max_abs_difference": 0
+      },
+      {
+        "config": "configs/b0/cub200.json",
+        "tasks": 2,
+        "max_abs_difference": 0
+      },
+      {
+        "config": "configs/b0/food101.json",
+        "tasks": 2,
+        "max_abs_difference": 0
+      },
+      {
+        "config": "configs/b0/imagenetr.json",
+        "tasks": 2,
+        "max_abs_difference": 0
+      },
+      {
+        "config": "configs/b0/objectnet.json",
+        "tasks": 2,
+        "max_abs_difference": 0
+      },
+      {
+        "config": "configs/b0/sun.json",
+        "tasks": 2,
+        "max_abs_difference": 0
+      },
+      {
+        "config": "configs/b0/ucf101.json",
+        "tasks": 2,
+        "max_abs_difference": 0
+      },
+      {
+        "config": "configs/second/aircraft.json",
+        "tasks": 2,
+        "max_abs_difference": 0
+      },
+      {
+        "config": "configs/second/cars.json",
+        "tasks": 2,
+        "max_abs_difference": 0
+      },
+      {
+        "config": "configs/second/cifar224.json",
+        "tasks": 2,
+        "max_abs_difference": 0
+      },
+      {
+        "config": "configs/second/cub200.json",
+        "tasks": 2,
+        "max_abs_difference": 0
+      },
+      {
+        "config": "configs/second/food101.json",
+        "tasks": 2,
+        "max_abs_difference": 0
+      },
+      {
+        "config": "configs/second/imagenetr.json",
+        "tasks": 2,
+        "max_abs_difference": 0
+      },
+      {
+        "config": "configs/second/objectnet.json",
+        "tasks": 2,
+        "max_abs_difference": 0
+      },
+      {
+        "config": "configs/second/sun.json",
+        "tasks": 2,
+        "max_abs_difference": 0
+      },
+      {
+        "config": "configs/second/ucf101.json",
+        "tasks": 2,
+        "max_abs_difference": 0
+      }
+    ]
+  },
+  "dataset_parity": {
+    "description": "All nine datasets: class order, every selected train/test sample and its order, labels, and transformed pixels of one image per split matched the original loaders. Both protocols use the same selected classes and data splits.",
+    "results": [
+      {
+        "dataset": "aircraft",
+        "class_order_equal": true,
+        "train_test_sample_order_equal": true,
+        "transform_pixels_equal": true
+      },
+      {
+        "dataset": "cars",
+        "class_order_equal": true,
+        "train_test_sample_order_equal": true,
+        "transform_pixels_equal": true
+      },
+      {
+        "dataset": "cifar224",
+        "class_order_equal": true,
+        "train_test_sample_order_equal": true,
+        "transform_pixels_equal": true
+      },
+      {
+        "dataset": "cub200",
+        "class_order_equal": true,
+        "train_test_sample_order_equal": true,
+        "transform_pixels_equal": true
+      },
+      {
+        "dataset": "food101",
+        "class_order_equal": true,
+        "train_test_sample_order_equal": true,
+        "transform_pixels_equal": true
+      },
+      {
+        "dataset": "imagenetr",
+        "class_order_equal": true,
+        "train_test_sample_order_equal": true,
+        "transform_pixels_equal": true
+      },
+      {
+        "dataset": "objectnet",
+        "class_order_equal": true,
+        "train_test_sample_order_equal": true,
+        "transform_pixels_equal": true
+      },
+      {
+        "dataset": "sun",
+        "class_order_equal": true,
+        "train_test_sample_order_equal": true,
+        "transform_pixels_equal": true
+      },
+      {
+        "dataset": "ucf101",
+        "class_order_equal": true,
+        "train_test_sample_order_equal": true,
+        "transform_pixels_equal": true
+      }
+    ]
+  },
+  "preflight": "All 18 configurations passed --check-only against the locally prepared datasets.",
+  "real_checkpoint_smoke": {
+    "scope": "CPU real-checkpoint smoke check on 4 ImageNet-R classes, 2 training images and 1 test image per class; not a full benchmark result.",
+    "stages": [
+      {
+        "seen_classes": 2,
+        "top1": 100.0,
+        "correct": 2,
+        "total": 2
+      },
+      {
+        "seen_classes": 4,
+        "top1": 100.0,
+        "correct": 4,
+        "total": 4
+      }
+    ]
+  },
+  "unit_tests": {
+    "count": 3,
+    "status": "passed"
+  },
+  "tested_environment": {
+    "python": "3.9",
+    "torch": "2.8.0+cu128",
+    "torchvision": "0.23.0+cu128",
+    "open_clip_torch": "2.17.1",
+    "numpy": "2.0.2",
+    "timm": "0.6.12",
+    "Pillow": "11.3.0"
+  },
+  "limitations": [
+    "CPU numerical parity and a small real-checkpoint smoke check do not establish bitwise GPU parity or a new measurement of all 18 full benchmarks.",
+    "Image-file validation checks membership, order and existence; it does not hash every image byte."
+  ]
+}

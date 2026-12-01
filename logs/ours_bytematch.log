@@ -1,0 +1,4 @@
+2 jobs, 2 slots
+done rc=0 results/ours_drd/cifar224_A_drd_bytematch.json
+done rc=0 results/ours_drd/imagenetr_A_drd_bytematch.json
+ALL DONE

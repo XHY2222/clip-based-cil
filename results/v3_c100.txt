@@ -1,0 +1,168 @@
+results/v3_c100/full_s1993.json --dataset cifar100 --method full --seed 1993
+results/v3_c100/diag_s1993.json --dataset cifar100 --method diag --seed 1993
+results/v3_c100/shared_s1993.json --dataset cifar100 --method shared --seed 1993
+results/v3_c100/mean_base_s1993.json --dataset cifar100 --method mean  --seed 1993
+results/v3_c100/ufill_base_B1024_s1993.json --dataset cifar100 --method ufill --budget 1024  --seed 1993
+results/v3_c100/drd_base_B1024_s1993.json --dataset cifar100 --method drd --budget 1024 --alpha 0  --seed 1993
+results/v3_c100/ufill_base_B2048_s1993.json --dataset cifar100 --method ufill --budget 2048  --seed 1993
+results/v3_c100/drd_base_B2048_s1993.json --dataset cifar100 --method drd --budget 2048 --alpha 0  --seed 1993
+results/v3_c100/ufill_base_B4096_s1993.json --dataset cifar100 --method ufill --budget 4096  --seed 1993
+results/v3_c100/drd_base_B4096_s1993.json --dataset cifar100 --method drd --budget 4096 --alpha 0  --seed 1993
+results/v3_c100/ufill_base_B8192_s1993.json --dataset cifar100 --method ufill --budget 8192  --seed 1993
+results/v3_c100/drd_base_B8192_s1993.json --dataset cifar100 --method drd --budget 8192 --alpha 0  --seed 1993
+results/v3_c100/ufill_base_B16384_s1993.json --dataset cifar100 --method ufill --budget 16384  --seed 1993
+results/v3_c100/drd_base_B16384_s1993.json --dataset cifar100 --method drd --budget 16384 --alpha 0  --seed 1993
+results/v3_c100/mean_mo_s1993.json --dataset cifar100 --method mean --mu_out 1 --seed 1993
+results/v3_c100/ufill_mo_B1024_s1993.json --dataset cifar100 --method ufill --budget 1024 --mu_out 1 --seed 1993
+results/v3_c100/drd_mo_B1024_s1993.json --dataset cifar100 --method drd --budget 1024 --alpha 0 --mu_out 1 --seed 1993
+results/v3_c100/ufill_mo_B2048_s1993.json --dataset cifar100 --method ufill --budget 2048 --mu_out 1 --seed 1993
+results/v3_c100/drd_mo_B2048_s1993.json --dataset cifar100 --method drd --budget 2048 --alpha 0 --mu_out 1 --seed 1993
+results/v3_c100/ufill_mo_B4096_s1993.json --dataset cifar100 --method ufill --budget 4096 --mu_out 1 --seed 1993
+results/v3_c100/drd_mo_B4096_s1993.json --dataset cifar100 --method drd --budget 4096 --alpha 0 --mu_out 1 --seed 1993
+results/v3_c100/ufill_mo_B8192_s1993.json --dataset cifar100 --method ufill --budget 8192 --mu_out 1 --seed 1993
+results/v3_c100/drd_mo_B8192_s1993.json --dataset cifar100 --method drd --budget 8192 --alpha 0 --mu_out 1 --seed 1993
+results/v3_c100/ufill_mo_B16384_s1993.json --dataset cifar100 --method ufill --budget 16384 --mu_out 1 --seed 1993
+results/v3_c100/drd_mo_B16384_s1993.json --dataset cifar100 --method drd --budget 16384 --alpha 0 --mu_out 1 --seed 1993
+results/v3_c100/mean_qrot_s1993.json --dataset cifar100 --method mean --qrot 1 --seed 1993
+results/v3_c100/ufill_qrot_B1024_s1993.json --dataset cifar100 --method ufill --budget 1024 --qrot 1 --seed 1993
+results/v3_c100/drd_qrot_B1024_s1993.json --dataset cifar100 --method drd --budget 1024 --alpha 0 --qrot 1 --seed 1993
+results/v3_c100/ufill_qrot_B2048_s1993.json --dataset cifar100 --method ufill --budget 2048 --qrot 1 --seed 1993
+results/v3_c100/drd_qrot_B2048_s1993.json --dataset cifar100 --method drd --budget 2048 --alpha 0 --qrot 1 --seed 1993
+results/v3_c100/ufill_qrot_B4096_s1993.json --dataset cifar100 --method ufill --budget 4096 --qrot 1 --seed 1993
+results/v3_c100/drd_qrot_B4096_s1993.json --dataset cifar100 --method drd --budget 4096 --alpha 0 --qrot 1 --seed 1993
+results/v3_c100/ufill_qrot_B8192_s1993.json --dataset cifar100 --method ufill --budget 8192 --qrot 1 --seed 1993
+results/v3_c100/drd_qrot_B8192_s1993.json --dataset cifar100 --method drd --budget 8192 --alpha 0 --qrot 1 --seed 1993
+results/v3_c100/ufill_qrot_B16384_s1993.json --dataset cifar100 --method ufill --budget 16384 --qrot 1 --seed 1993
+results/v3_c100/drd_qrot_B16384_s1993.json --dataset cifar100 --method drd --budget 16384 --alpha 0 --qrot 1 --seed 1993
+results/v3_c100/mean_qrotmo_s1993.json --dataset cifar100 --method mean --qrot 1 --mu_out 1 --seed 1993
+results/v3_c100/ufill_qrotmo_B1024_s1993.json --dataset cifar100 --method ufill --budget 1024 --qrot 1 --mu_out 1 --seed 1993
+results/v3_c100/drd_qrotmo_B1024_s1993.json --dataset cifar100 --method drd --budget 1024 --alpha 0 --qrot 1 --mu_out 1 --seed 1993
+results/v3_c100/ufill_qrotmo_B2048_s1993.json --dataset cifar100 --method ufill --budget 2048 --qrot 1 --mu_out 1 --seed 1993
+results/v3_c100/drd_qrotmo_B2048_s1993.json --dataset cifar100 --method drd --budget 2048 --alpha 0 --qrot 1 --mu_out 1 --seed 1993
+results/v3_c100/ufill_qrotmo_B4096_s1993.json --dataset cifar100 --method ufill --budget 4096 --qrot 1 --mu_out 1 --seed 1993
+results/v3_c100/drd_qrotmo_B4096_s1993.json --dataset cifar100 --method drd --budget 4096 --alpha 0 --qrot 1 --mu_out 1 --seed 1993
+results/v3_c100/ufill_qrotmo_B8192_s1993.json --dataset cifar100 --method ufill --budget 8192 --qrot 1 --mu_out 1 --seed 1993
+results/v3_c100/drd_qrotmo_B8192_s1993.json --dataset cifar100 --method drd --budget 8192 --alpha 0 --qrot 1 --mu_out 1 --seed 1993
+results/v3_c100/ufill_qrotmo_B16384_s1993.json --dataset cifar100 --method ufill --budget 16384 --qrot 1 --mu_out 1 --seed 1993
+results/v3_c100/drd_qrotmo_B16384_s1993.json --dataset cifar100 --method drd --budget 16384 --alpha 0 --qrot 1 --mu_out 1 --seed 1993
+results/v3_c100/drdtext10_qrotmo_B1024_s1993.json --dataset cifar100 --method drd --budget 1024 --alpha 10 --qrot 1 --mu_out 1 --seed 1993
+results/v3_c100/drdlda10_qrotmo_B1024_s1993.json --dataset cifar100 --method drd --budget 1024 --alpha 10 --wdir lda --qrot 1 --mu_out 1 --seed 1993
+results/v3_c100/ufillb8_qrotmo_B1024_s1993.json --dataset cifar100 --method ufill --budget 1024 --b_fixed 8 --qrot 1 --mu_out 1 --seed 1993
+results/v3_c100/drdtext10_qrotmo_B2048_s1993.json --dataset cifar100 --method drd --budget 2048 --alpha 10 --qrot 1 --mu_out 1 --seed 1993
+results/v3_c100/drdlda10_qrotmo_B2048_s1993.json --dataset cifar100 --method drd --budget 2048 --alpha 10 --wdir lda --qrot 1 --mu_out 1 --seed 1993
+results/v3_c100/ufillb8_qrotmo_B2048_s1993.json --dataset cifar100 --method ufill --budget 2048 --b_fixed 8 --qrot 1 --mu_out 1 --seed 1993
+results/v3_c100/drdtext10_qrotmo_B4096_s1993.json --dataset cifar100 --method drd --budget 4096 --alpha 10 --qrot 1 --mu_out 1 --seed 1993
+results/v3_c100/drdlda10_qrotmo_B4096_s1993.json --dataset cifar100 --method drd --budget 4096 --alpha 10 --wdir lda --qrot 1 --mu_out 1 --seed 1993
+results/v3_c100/ufillb8_qrotmo_B4096_s1993.json --dataset cifar100 --method ufill --budget 4096 --b_fixed 8 --qrot 1 --mu_out 1 --seed 1993
+results/v3_c100/full_s1.json --dataset cifar100 --method full --seed 1
+results/v3_c100/diag_s1.json --dataset cifar100 --method diag --seed 1
+results/v3_c100/shared_s1.json --dataset cifar100 --method shared --seed 1
+results/v3_c100/mean_base_s1.json --dataset cifar100 --method mean  --seed 1
+results/v3_c100/ufill_base_B1024_s1.json --dataset cifar100 --method ufill --budget 1024  --seed 1
+results/v3_c100/drd_base_B1024_s1.json --dataset cifar100 --method drd --budget 1024 --alpha 0  --seed 1
+results/v3_c100/ufill_base_B2048_s1.json --dataset cifar100 --method ufill --budget 2048  --seed 1
+results/v3_c100/drd_base_B2048_s1.json --dataset cifar100 --method drd --budget 2048 --alpha 0  --seed 1
+results/v3_c100/ufill_base_B4096_s1.json --dataset cifar100 --method ufill --budget 4096  --seed 1
+results/v3_c100/drd_base_B4096_s1.json --dataset cifar100 --method drd --budget 4096 --alpha 0  --seed 1
+results/v3_c100/ufill_base_B8192_s1.json --dataset cifar100 --method ufill --budget 8192  --seed 1
+results/v3_c100/drd_base_B8192_s1.json --dataset cifar100 --method drd --budget 8192 --alpha 0  --seed 1
+results/v3_c100/ufill_base_B16384_s1.json --dataset cifar100 --method ufill --budget 16384  --seed 1
+results/v3_c100/drd_base_B16384_s1.json --dataset cifar100 --method drd --budget 16384 --alpha 0  --seed 1
+results/v3_c100/mean_mo_s1.json --dataset cifar100 --method mean --mu_out 1 --seed 1
+results/v3_c100/ufill_mo_B1024_s1.json --dataset cifar100 --method ufill --budget 1024 --mu_out 1 --seed 1
+results/v3_c100/drd_mo_B1024_s1.json --dataset cifar100 --method drd --budget 1024 --alpha 0 --mu_out 1 --seed 1
+results/v3_c100/ufill_mo_B2048_s1.json --dataset cifar100 --method ufill --budget 2048 --mu_out 1 --seed 1
+results/v3_c100/drd_mo_B2048_s1.json --dataset cifar100 --method drd --budget 2048 --alpha 0 --mu_out 1 --seed 1
+results/v3_c100/ufill_mo_B4096_s1.json --dataset cifar100 --method ufill --budget 4096 --mu_out 1 --seed 1
+results/v3_c100/drd_mo_B4096_s1.json --dataset cifar100 --method drd --budget 4096 --alpha 0 --mu_out 1 --seed 1
+results/v3_c100/ufill_mo_B8192_s1.json --dataset cifar100 --method ufill --budget 8192 --mu_out 1 --seed 1
+results/v3_c100/drd_mo_B8192_s1.json --dataset cifar100 --method drd --budget 8192 --alpha 0 --mu_out 1 --seed 1
+results/v3_c100/ufill_mo_B16384_s1.json --dataset cifar100 --method ufill --budget 16384 --mu_out 1 --seed 1
+results/v3_c100/drd_mo_B16384_s1.json --dataset cifar100 --method drd --budget 16384 --alpha 0 --mu_out 1 --seed 1
+results/v3_c100/mean_qrot_s1.json --dataset cifar100 --method mean --qrot 1 --seed 1
+results/v3_c100/ufill_qrot_B1024_s1.json --dataset cifar100 --method ufill --budget 1024 --qrot 1 --seed 1
+results/v3_c100/drd_qrot_B1024_s1.json --dataset cifar100 --method drd --budget 1024 --alpha 0 --qrot 1 --seed 1
+results/v3_c100/ufill_qrot_B2048_s1.json --dataset cifar100 --method ufill --budget 2048 --qrot 1 --seed 1
+results/v3_c100/drd_qrot_B2048_s1.json --dataset cifar100 --method drd --budget 2048 --alpha 0 --qrot 1 --seed 1
+results/v3_c100/ufill_qrot_B4096_s1.json --dataset cifar100 --method ufill --budget 4096 --qrot 1 --seed 1
+results/v3_c100/drd_qrot_B4096_s1.json --dataset cifar100 --method drd --budget 4096 --alpha 0 --qrot 1 --seed 1
+results/v3_c100/ufill_qrot_B8192_s1.json --dataset cifar100 --method ufill --budget 8192 --qrot 1 --seed 1
+results/v3_c100/drd_qrot_B8192_s1.json --dataset cifar100 --method drd --budget 8192 --alpha 0 --qrot 1 --seed 1
+results/v3_c100/ufill_qrot_B16384_s1.json --dataset cifar100 --method ufill --budget 16384 --qrot 1 --seed 1
+results/v3_c100/drd_qrot_B16384_s1.json --dataset cifar100 --method drd --budget 16384 --alpha 0 --qrot 1 --seed 1
+results/v3_c100/mean_qrotmo_s1.json --dataset cifar100 --method mean --qrot 1 --mu_out 1 --seed 1
+results/v3_c100/ufill_qrotmo_B1024_s1.json --dataset cifar100 --method ufill --budget 1024 --qrot 1 --mu_out 1 --seed 1
+results/v3_c100/drd_qrotmo_B1024_s1.json --dataset cifar100 --method drd --budget 1024 --alpha 0 --qrot 1 --mu_out 1 --seed 1
+results/v3_c100/ufill_qrotmo_B2048_s1.json --dataset cifar100 --method ufill --budget 2048 --qrot 1 --mu_out 1 --seed 1
+results/v3_c100/drd_qrotmo_B2048_s1.json --dataset cifar100 --method drd --budget 2048 --alpha 0 --qrot 1 --mu_out 1 --seed 1
+results/v3_c100/ufill_qrotmo_B4096_s1.json --dataset cifar100 --method ufill --budget 4096 --qrot 1 --mu_out 1 --seed 1
+results/v3_c100/drd_qrotmo_B4096_s1.json --dataset cifar100 --method drd --budget 4096 --alpha 0 --qrot 1 --mu_out 1 --seed 1
+results/v3_c100/ufill_qrotmo_B8192_s1.json --dataset cifar100 --method ufill --budget 8192 --qrot 1 --mu_out 1 --seed 1
+results/v3_c100/drd_qrotmo_B8192_s1.json --dataset cifar100 --method drd --budget 8192 --alpha 0 --qrot 1 --mu_out 1 --seed 1
+results/v3_c100/ufill_qrotmo_B16384_s1.json --dataset cifar100 --method ufill --budget 16384 --qrot 1 --mu_out 1 --seed 1
+results/v3_c100/drd_qrotmo_B16384_s1.json --dataset cifar100 --method drd --budget 16384 --alpha 0 --qrot 1 --mu_out 1 --seed 1
+results/v3_c100/drdtext10_qrotmo_B1024_s1.json --dataset cifar100 --method drd --budget 1024 --alpha 10 --qrot 1 --mu_out 1 --seed 1
+results/v3_c100/drdlda10_qrotmo_B1024_s1.json --dataset cifar100 --method drd --budget 1024 --alpha 10 --wdir lda --qrot 1 --mu_out 1 --seed 1
+results/v3_c100/ufillb8_qrotmo_B1024_s1.json --dataset cifar100 --method ufill --budget 1024 --b_fixed 8 --qrot 1 --mu_out 1 --seed 1
+results/v3_c100/drdtext10_qrotmo_B2048_s1.json --dataset cifar100 --method drd --budget 2048 --alpha 10 --qrot 1 --mu_out 1 --seed 1
+results/v3_c100/drdlda10_qrotmo_B2048_s1.json --dataset cifar100 --method drd --budget 2048 --alpha 10 --wdir lda --qrot 1 --mu_out 1 --seed 1
+results/v3_c100/ufillb8_qrotmo_B2048_s1.json --dataset cifar100 --method ufill --budget 2048 --b_fixed 8 --qrot 1 --mu_out 1 --seed 1
+results/v3_c100/drdtext10_qrotmo_B4096_s1.json --dataset cifar100 --method drd --budget 4096 --alpha 10 --qrot 1 --mu_out 1 --seed 1
+results/v3_c100/drdlda10_qrotmo_B4096_s1.json --dataset cifar100 --method drd --budget 4096 --alpha 10 --wdir lda --qrot 1 --mu_out 1 --seed 1
+results/v3_c100/ufillb8_qrotmo_B4096_s1.json --dataset cifar100 --method ufill --budget 4096 --b_fixed 8 --qrot 1 --mu_out 1 --seed 1
+results/v3_c100/full_s2.json --dataset cifar100 --method full --seed 2
+results/v3_c100/diag_s2.json --dataset cifar100 --method diag --seed 2
+results/v3_c100/shared_s2.json --dataset cifar100 --method shared --seed 2
+results/v3_c100/mean_base_s2.json --dataset cifar100 --method mean  --seed 2
+results/v3_c100/ufill_base_B1024_s2.json --dataset cifar100 --method ufill --budget 1024  --seed 2
+results/v3_c100/drd_base_B1024_s2.json --dataset cifar100 --method drd --budget 1024 --alpha 0  --seed 2
+results/v3_c100/ufill_base_B2048_s2.json --dataset cifar100 --method ufill --budget 2048  --seed 2
+results/v3_c100/drd_base_B2048_s2.json --dataset cifar100 --method drd --budget 2048 --alpha 0  --seed 2
+results/v3_c100/ufill_base_B4096_s2.json --dataset cifar100 --method ufill --budget 4096  --seed 2
+results/v3_c100/drd_base_B4096_s2.json --dataset cifar100 --method drd --budget 4096 --alpha 0  --seed 2
+results/v3_c100/ufill_base_B8192_s2.json --dataset cifar100 --method ufill --budget 8192  --seed 2
+results/v3_c100/drd_base_B8192_s2.json --dataset cifar100 --method drd --budget 8192 --alpha 0  --seed 2
+results/v3_c100/ufill_base_B16384_s2.json --dataset cifar100 --method ufill --budget 16384  --seed 2
+results/v3_c100/drd_base_B16384_s2.json --dataset cifar100 --method drd --budget 16384 --alpha 0  --seed 2
+results/v3_c100/mean_mo_s2.json --dataset cifar100 --method mean --mu_out 1 --seed 2
+results/v3_c100/ufill_mo_B1024_s2.json --dataset cifar100 --method ufill --budget 1024 --mu_out 1 --seed 2
+results/v3_c100/drd_mo_B1024_s2.json --dataset cifar100 --method drd --budget 1024 --alpha 0 --mu_out 1 --seed 2
+results/v3_c100/ufill_mo_B2048_s2.json --dataset cifar100 --method ufill --budget 2048 --mu_out 1 --seed 2
+results/v3_c100/drd_mo_B2048_s2.json --dataset cifar100 --method drd --budget 2048 --alpha 0 --mu_out 1 --seed 2
+results/v3_c100/ufill_mo_B4096_s2.json --dataset cifar100 --method ufill --budget 4096 --mu_out 1 --seed 2
+results/v3_c100/drd_mo_B4096_s2.json --dataset cifar100 --method drd --budget 4096 --alpha 0 --mu_out 1 --seed 2
+results/v3_c100/ufill_mo_B8192_s2.json --dataset cifar100 --method ufill --budget 8192 --mu_out 1 --seed 2
+results/v3_c100/drd_mo_B8192_s2.json --dataset cifar100 --method drd --budget 8192 --alpha 0 --mu_out 1 --seed 2
+results/v3_c100/ufill_mo_B16384_s2.json --dataset cifar100 --method ufill --budget 16384 --mu_out 1 --seed 2
+results/v3_c100/drd_mo_B16384_s2.json --dataset cifar100 --method drd --budget 16384 --alpha 0 --mu_out 1 --seed 2
+results/v3_c100/mean_qrot_s2.json --dataset cifar100 --method mean --qrot 1 --seed 2
+results/v3_c100/ufill_qrot_B1024_s2.json --dataset cifar100 --method ufill --budget 1024 --qrot 1 --seed 2
+results/v3_c100/drd_qrot_B1024_s2.json --dataset cifar100 --method drd --budget 1024 --alpha 0 --qrot 1 --seed 2
+results/v3_c100/ufill_qrot_B2048_s2.json --dataset cifar100 --method ufill --budget 2048 --qrot 1 --seed 2
+results/v3_c100/drd_qrot_B2048_s2.json --dataset cifar100 --method drd --budget 2048 --alpha 0 --qrot 1 --seed 2
+results/v3_c100/ufill_qrot_B4096_s2.json --dataset cifar100 --method ufill --budget 4096 --qrot 1 --seed 2
+results/v3_c100/drd_qrot_B4096_s2.json --dataset cifar100 --method drd --budget 4096 --alpha 0 --qrot 1 --seed 2
+results/v3_c100/ufill_qrot_B8192_s2.json --dataset cifar100 --method ufill --budget 8192 --qrot 1 --seed 2
+results/v3_c100/drd_qrot_B8192_s2.json --dataset cifar100 --method drd --budget 8192 --alpha 0 --qrot 1 --seed 2
+results/v3_c100/ufill_qrot_B16384_s2.json --dataset cifar100 --method ufill --budget 16384 --qrot 1 --seed 2
+results/v3_c100/drd_qrot_B16384_s2.json --dataset cifar100 --method drd --budget 16384 --alpha 0 --qrot 1 --seed 2
+results/v3_c100/mean_qrotmo_s2.json --dataset cifar100 --method mean --qrot 1 --mu_out 1 --seed 2
+results/v3_c100/ufill_qrotmo_B1024_s2.json --dataset cifar100 --method ufill --budget 1024 --qrot 1 --mu_out 1 --seed 2
+results/v3_c100/drd_qrotmo_B1024_s2.json --dataset cifar100 --method drd --budget 1024 --alpha 0 --qrot 1 --mu_out 1 --seed 2
+results/v3_c100/ufill_qrotmo_B2048_s2.json --dataset cifar100 --method ufill --budget 2048 --qrot 1 --mu_out 1 --seed 2
+results/v3_c100/drd_qrotmo_B2048_s2.json --dataset cifar100 --method drd --budget 2048 --alpha 0 --qrot 1 --mu_out 1 --seed 2
+results/v3_c100/ufill_qrotmo_B4096_s2.json --dataset cifar100 --method ufill --budget 4096 --qrot 1 --mu_out 1 --seed 2
+results/v3_c100/drd_qrotmo_B4096_s2.json --dataset cifar100 --method drd --budget 4096 --alpha 0 --qrot 1 --mu_out 1 --seed 2
+results/v3_c100/ufill_qrotmo_B8192_s2.json --dataset cifar100 --method ufill --budget 8192 --qrot 1 --mu_out 1 --seed 2
+results/v3_c100/drd_qrotmo_B8192_s2.json --dataset cifar100 --method drd --budget 8192 --alpha 0 --qrot 1 --mu_out 1 --seed 2
+results/v3_c100/ufill_qrotmo_B16384_s2.json --dataset cifar100 --method ufill --budget 16384 --qrot 1 --mu_out 1 --seed 2
+results/v3_c100/drd_qrotmo_B16384_s2.json --dataset cifar100 --method drd --budget 16384 --alpha 0 --qrot 1 --mu_out 1 --seed 2
+results/v3_c100/drdtext10_qrotmo_B1024_s2.json --dataset cifar100 --method drd --budget 1024 --alpha 10 --qrot 1 --mu_out 1 --seed 2
+results/v3_c100/drdlda10_qrotmo_B1024_s2.json --dataset cifar100 --method drd --budget 1024 --alpha 10 --wdir lda --qrot 1 --mu_out 1 --seed 2
+results/v3_c100/ufillb8_qrotmo_B1024_s2.json --dataset cifar100 --method ufill --budget 1024 --b_fixed 8 --qrot 1 --mu_out 1 --seed 2
+results/v3_c100/drdtext10_qrotmo_B2048_s2.json --dataset cifar100 --method drd --budget 2048 --alpha 10 --qrot 1 --mu_out 1 --seed 2
+results/v3_c100/drdlda10_qrotmo_B2048_s2.json --dataset cifar100 --method drd --budget 2048 --alpha 10 --wdir lda --qrot 1 --mu_out 1 --seed 2
+results/v3_c100/ufillb8_qrotmo_B2048_s2.json --dataset cifar100 --method ufill --budget 2048 --b_fixed 8 --qrot 1 --mu_out 1 --seed 2
+results/v3_c100/drdtext10_qrotmo_B4096_s2.json --dataset cifar100 --method drd --budget 4096 --alpha 10 --qrot 1 --mu_out 1 --seed 2
+results/v3_c100/drdlda10_qrotmo_B4096_s2.json --dataset cifar100 --method drd --budget 4096 --alpha 10 --wdir lda --qrot 1 --mu_out 1 --seed 2
+results/v3_c100/ufillb8_qrotmo_B4096_s2.json --dataset cifar100 --method ufill --budget 4096 --b_fixed 8 --qrot 1 --mu_out 1 --seed 2

@@ -1,0 +1,2 @@
+results/ours_tap/test2_cifar224_nores.json --dataset cifar224 --val 0 --prompt_epochs 3 --lr_p 1e-2 --budgets 16384,32768 --resid 0
+results/ours_tap/test2_imagenetr_res.json --dataset imagenetr --val 0 --prompt_epochs 3 --lr_p 1e-2 --budgets 16384,32768

@@ -1,0 +1,40 @@
+{
+  "dataset": "cars",
+  "protocol": "b0",
+  "class_order_seed": 1993,
+  "torch_seed": 1,
+  "increments": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+  ],
+  "total_class_num": 100,
+  "templates": [
+    "a photo of a {}.",
+    "a photo of the {}.",
+    "a photo of my {}.",
+    "i love my {}!",
+    "a photo of my dirty {}.",
+    "a photo of my clean {}.",
+    "a photo of my new {}.",
+    "a photo of my old {}."
+  ],
+  "batch_size": 128,
+  "covariance_reg": 0.001,
+  "gda_qda_shrinkage": 0.025,
+  "clip_poe_gamma": 0.35,
+  "clip_poe_gda_temperature": 0.4,
+  "clip_poe_text_temperature": 1.6,
+  "clip_poe_logit_scale": 100.0,
+  "template_weight_strength": 1.0,
+  "template_weight_epochs": 1,
+  "template_weight_lr": 0.02,
+  "template_weight_entropy": 0.0003333333333333333
+}

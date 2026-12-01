@@ -1,0 +1,4 @@
+2 jobs, 2 slots
+done rc=0 results/smoke/full.json
+done rc=0 results/smoke/drd2k.json
+ALL DONE

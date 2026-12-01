@@ -1,0 +1,36 @@
+34 jobs, 6 slots
+done rc=0 results/route3/cifar224/cls_A_B1024.json
+done rc=0 results/route3/cifar224/cls_B_B1024.json
+done rc=0 results/route3/cifar224/cls_Cmd_B1024.json
+done rc=0 results/route3/cifar224/cls_A_B2048.json
+done rc=0 results/route3/cifar224/cls_Chead_B1024.json
+done rc=0 results/route3/cifar224/cls_E_full.json
+done rc=0 results/route3/cifar224/cls_B_B2048.json
+done rc=0 results/route3/cifar224/cls_Cmd_B2048.json
+done rc=0 results/route3/cifar224/cls_A_B4096.json
+done rc=0 results/route3/cifar224/cls_Chead_B2048.json
+done rc=0 results/route3/cifar224/cls_B_B4096.json
+done rc=0 results/route3/cifar224/cls_Chead_B4096.json
+done rc=0 results/route3/cifar224/cls_Cmd_B4096.json
+done rc=0 results/route3/cifar224/cls_A_B8192.json
+done rc=0 results/route3/cifar224/cls_B_B8192.json
+done rc=0 results/route3/cifar224/cls_Cmd_B8192.json
+done rc=0 results/route3/cifar224/cls_Chead_B8192.json
+done rc=0 results/route3/imagenetr/cls_A_B1024.json
+done rc=0 results/route3/imagenetr/cls_B_B1024.json
+done rc=0 results/route3/imagenetr/cls_E_full.json
+done rc=0 results/route3/imagenetr/cls_Cmd_B1024.json
+done rc=0 results/route3/imagenetr/cls_A_B2048.json
+done rc=0 results/route3/imagenetr/cls_Chead_B1024.json
+done rc=0 results/route3/imagenetr/cls_B_B2048.json
+done rc=0 results/route3/imagenetr/cls_Cmd_B2048.json
+done rc=0 results/route3/imagenetr/cls_A_B4096.json
+done rc=0 results/route3/imagenetr/cls_Chead_B2048.json
+done rc=0 results/route3/imagenetr/cls_B_B4096.json
+done rc=0 results/route3/imagenetr/cls_Chead_B4096.json
+done rc=0 results/route3/imagenetr/cls_Cmd_B4096.json
+done rc=0 results/route3/imagenetr/cls_A_B8192.json
+done rc=0 results/route3/imagenetr/cls_B_B8192.json
+done rc=0 results/route3/imagenetr/cls_Cmd_B8192.json
+done rc=0 results/route3/imagenetr/cls_Chead_B8192.json
+ALL DONE

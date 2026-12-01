@@ -1,0 +1,8 @@
+6 jobs, 6 slots
+done rc=0 results/ours_tap/val9_imagenetr_shal_sr32.json
+done rc=0 results/ours_tap/val9_cifar224_deep_fix_txtraw_tw.json
+done rc=0 results/ours_tap/val9_imagenetr_shal_sr32_txtraw.json
+done rc=0 results/ours_tap/val9_imagenetr_shal_txtraw.json
+done rc=0 results/ours_tap/val9_cifar224_deep_fix_txtraw.json
+done rc=0 results/ours_tap/val9_cifar224_deep_fix.json
+ALL DONE

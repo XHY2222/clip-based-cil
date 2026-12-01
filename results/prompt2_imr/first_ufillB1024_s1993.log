@@ -1,0 +1,11 @@
+[t0] beta0.0=0.9341 beta0.5=0.9484 beta0.8=0.9542 beta0.9=0.9542 beta1.0=0.9513 qda0.2=0.9269 bytes_per_class=1014.7000 prompt_norm_change=2.6118
+[t1] beta0.0=0.9057 beta0.5=0.9281 beta0.8=0.9311 beta0.9=0.9274 beta1.0=0.9244 qda0.2=0.8975 bytes_per_class=1014.7000 prompt_norm_change=0.0000
+[t2] beta0.0=0.8900 beta0.5=0.9190 beta0.8=0.9216 beta0.9=0.9154 beta1.0=0.9076 qda0.2=0.8729 bytes_per_class=1014.7000 prompt_norm_change=0.0000
+[t3] beta0.0=0.8653 beta0.5=0.8961 beta0.8=0.8969 beta0.9=0.8905 beta1.0=0.8833 qda0.2=0.8465 bytes_per_class=1014.7000 prompt_norm_change=0.0000
+[t4] beta0.0=0.8454 beta0.5=0.8780 beta0.8=0.8738 beta0.9=0.8675 beta1.0=0.8622 qda0.2=0.8276 bytes_per_class=1014.7000 prompt_norm_change=0.0000
+[t5] beta0.0=0.8273 beta0.5=0.8641 beta0.8=0.8614 beta0.9=0.8541 beta1.0=0.8478 qda0.2=0.8162 bytes_per_class=1014.7000 prompt_norm_change=0.0000
+[t6] beta0.0=0.8129 beta0.5=0.8535 beta0.8=0.8481 beta0.9=0.8445 beta1.0=0.8353 qda0.2=0.8051 bytes_per_class=1014.7000 prompt_norm_change=0.0000
+[t7] beta0.0=0.7998 beta0.5=0.8408 beta0.8=0.8380 beta0.9=0.8338 beta1.0=0.8267 qda0.2=0.7992 bytes_per_class=1014.7000 prompt_norm_change=0.0000
+[t8] beta0.0=0.7898 beta0.5=0.8339 beta0.8=0.8328 beta0.9=0.8270 beta1.0=0.8210 qda0.2=0.7902 bytes_per_class=1014.7000 prompt_norm_change=0.0000
+[t9] beta0.0=0.7803 beta0.5=0.8273 beta0.8=0.8284 beta0.9=0.8216 beta1.0=0.8144 qda0.2=0.7844 bytes_per_class=1014.7000 prompt_norm_change=0.0000
+{"beta0.0": {"final": 0.7802600860595703, "avg_inc": 0.8450611889362335, "forgetting": 0.06173800097571479}, "beta0.5": {"final": 0.8272757530212402, "avg_inc": 0.8789282381534577, "forgetting": 0.052651047706604004}, "beta0.8": {"final": 0.8284428119659424, "avg_inc": 0.8786218523979187, "forgetting": 0.05616680118772718}, "beta0.9": {"final": 0.821607232093811, "avg_inc": 0.873596328496933, "forgetting": 0.05682283639907837}, "beta1.0": {"final": 0.8144381642341614, "avg_inc": 0.8674110233783722, "forgetting": 0.05804829465018378}, "qda0.2": {"final": 0.7844281196594238, "avg_inc": 0.836657065153122, "forgetting": 0.06436807579464382}}

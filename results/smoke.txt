@@ -1,0 +1,2 @@
+results/smoke/full.json --dataset cifar100 --method full --epochs 5
+results/smoke/drd2k.json --dataset cifar100 --method drd --budget 2048 --epochs 5

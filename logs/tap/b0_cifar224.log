@@ -1,0 +1,11 @@
+Task 1/10 classes=10 top1=98.40 (20s)
+Task 2/10 classes=20 top1=94.75 (42s)
+Task 3/10 classes=30 top1=93.20 (64s)
+Task 4/10 classes=40 top1=90.98 (88s)
+Task 5/10 classes=50 top1=89.58 (112s)
+Task 6/10 classes=60 top1=88.20 (138s)
+Task 7/10 classes=70 top1=87.89 (166s)
+Task 8/10 classes=80 top1=86.18 (195s)
+Task 9/10 classes=90 top1=85.08 (224s)
+Task 10/10 classes=100 top1=84.16 (254s)
+Complete: average=89.842 final=84.16

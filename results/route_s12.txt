@@ -1,0 +1,126 @@
+results/route/cifar224/E_full.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method full
+results/route/cifar224/E_mean.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method mean
+results/route/cifar224/E_diag.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method diag
+results/route/cifar224/E3_pca16_B1024.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method uniform --b_fixed 16 --budget 1024
+results/route/cifar224/A_ufill_B1024.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 1024
+results/route/cifar224/B_drd_B1024.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --budget 1024
+results/route/cifar224/Bintra_drd_B1024.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --alloc_scope class --budget 1024
+results/route/cifar224/C_text_B1024.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir text --budget 1024
+results/route/cifar224/C_meandiff_B1024.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir meandiff --budget 1024
+results/route/cifar224/C_lda_B1024.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir lda --budget 1024
+results/route/cifar224/C_head_B1024.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir head --budget 1024
+results/route/cifar224/D_text_B1024.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir text --budget 1024
+results/route/cifar224/D_head_B1024.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir head --budget 1024
+results/route/cifar224/R0_risk_B1024.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --alloc_obj risk --budget 1024
+results/route/cifar224/Rhead_risk_B1024.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir head --alloc_obj risk --budget 1024
+results/route/cifar224/E3_pca16_B2048.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method uniform --b_fixed 16 --budget 2048
+results/route/cifar224/A_ufill_B2048.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 2048
+results/route/cifar224/B_drd_B2048.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --budget 2048
+results/route/cifar224/Bintra_drd_B2048.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --alloc_scope class --budget 2048
+results/route/cifar224/C_text_B2048.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir text --budget 2048
+results/route/cifar224/C_meandiff_B2048.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir meandiff --budget 2048
+results/route/cifar224/C_lda_B2048.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir lda --budget 2048
+results/route/cifar224/C_head_B2048.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir head --budget 2048
+results/route/cifar224/D_text_B2048.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir text --budget 2048
+results/route/cifar224/D_head_B2048.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir head --budget 2048
+results/route/cifar224/R0_risk_B2048.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --alloc_obj risk --budget 2048
+results/route/cifar224/Rhead_risk_B2048.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir head --alloc_obj risk --budget 2048
+results/route/cifar224/E3_pca16_B4096.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method uniform --b_fixed 16 --budget 4096
+results/route/cifar224/A_ufill_B4096.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 4096
+results/route/cifar224/B_drd_B4096.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --budget 4096
+results/route/cifar224/Bintra_drd_B4096.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --alloc_scope class --budget 4096
+results/route/cifar224/C_text_B4096.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir text --budget 4096
+results/route/cifar224/C_meandiff_B4096.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir meandiff --budget 4096
+results/route/cifar224/C_lda_B4096.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir lda --budget 4096
+results/route/cifar224/C_head_B4096.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir head --budget 4096
+results/route/cifar224/D_text_B4096.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir text --budget 4096
+results/route/cifar224/D_head_B4096.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir head --budget 4096
+results/route/cifar224/R0_risk_B4096.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --alloc_obj risk --budget 4096
+results/route/cifar224/Rhead_risk_B4096.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir head --alloc_obj risk --budget 4096
+results/route/cifar224/E3_pca16_B8192.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method uniform --b_fixed 16 --budget 8192
+results/route/cifar224/A_ufill_B8192.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 8192
+results/route/cifar224/B_drd_B8192.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --budget 8192
+results/route/cifar224/Bintra_drd_B8192.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --alloc_scope class --budget 8192
+results/route/cifar224/C_text_B8192.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir text --budget 8192
+results/route/cifar224/C_meandiff_B8192.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir meandiff --budget 8192
+results/route/cifar224/C_lda_B8192.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir lda --budget 8192
+results/route/cifar224/C_head_B8192.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir head --budget 8192
+results/route/cifar224/D_text_B8192.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir text --budget 8192
+results/route/cifar224/D_head_B8192.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir head --budget 8192
+results/route/cifar224/R0_risk_B8192.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --alloc_obj risk --budget 8192
+results/route/cifar224/Rhead_risk_B8192.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir head --alloc_obj risk --budget 8192
+results/route/cifar224/E3_pca16_B16384.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method uniform --b_fixed 16 --budget 16384
+results/route/cifar224/A_ufill_B16384.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 16384
+results/route/cifar224/B_drd_B16384.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --budget 16384
+results/route/cifar224/Bintra_drd_B16384.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --alloc_scope class --budget 16384
+results/route/cifar224/C_text_B16384.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir text --budget 16384
+results/route/cifar224/C_meandiff_B16384.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir meandiff --budget 16384
+results/route/cifar224/C_lda_B16384.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir lda --budget 16384
+results/route/cifar224/C_head_B16384.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir head --budget 16384
+results/route/cifar224/D_text_B16384.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir text --budget 16384
+results/route/cifar224/D_head_B16384.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir head --budget 16384
+results/route/cifar224/R0_risk_B16384.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --alloc_obj risk --budget 16384
+results/route/cifar224/Rhead_risk_B16384.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir head --alloc_obj risk --budget 16384
+results/route/imagenetr/E_full.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method full
+results/route/imagenetr/E_mean.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method mean
+results/route/imagenetr/E_diag.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method diag
+results/route/imagenetr/E3_pca16_B1024.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method uniform --b_fixed 16 --budget 1024
+results/route/imagenetr/A_ufill_B1024.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 1024
+results/route/imagenetr/B_drd_B1024.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --budget 1024
+results/route/imagenetr/Bintra_drd_B1024.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --alloc_scope class --budget 1024
+results/route/imagenetr/C_text_B1024.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir text --budget 1024
+results/route/imagenetr/C_meandiff_B1024.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir meandiff --budget 1024
+results/route/imagenetr/C_lda_B1024.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir lda --budget 1024
+results/route/imagenetr/C_head_B1024.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir head --budget 1024
+results/route/imagenetr/D_text_B1024.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir text --budget 1024
+results/route/imagenetr/D_head_B1024.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir head --budget 1024
+results/route/imagenetr/R0_risk_B1024.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --alloc_obj risk --budget 1024
+results/route/imagenetr/Rhead_risk_B1024.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir head --alloc_obj risk --budget 1024
+results/route/imagenetr/E3_pca16_B2048.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method uniform --b_fixed 16 --budget 2048
+results/route/imagenetr/A_ufill_B2048.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 2048
+results/route/imagenetr/B_drd_B2048.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --budget 2048
+results/route/imagenetr/Bintra_drd_B2048.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --alloc_scope class --budget 2048
+results/route/imagenetr/C_text_B2048.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir text --budget 2048
+results/route/imagenetr/C_meandiff_B2048.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir meandiff --budget 2048
+results/route/imagenetr/C_lda_B2048.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir lda --budget 2048
+results/route/imagenetr/C_head_B2048.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir head --budget 2048
+results/route/imagenetr/D_text_B2048.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir text --budget 2048
+results/route/imagenetr/D_head_B2048.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir head --budget 2048
+results/route/imagenetr/R0_risk_B2048.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --alloc_obj risk --budget 2048
+results/route/imagenetr/Rhead_risk_B2048.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir head --alloc_obj risk --budget 2048
+results/route/imagenetr/E3_pca16_B4096.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method uniform --b_fixed 16 --budget 4096
+results/route/imagenetr/A_ufill_B4096.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 4096
+results/route/imagenetr/B_drd_B4096.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --budget 4096
+results/route/imagenetr/Bintra_drd_B4096.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --alloc_scope class --budget 4096
+results/route/imagenetr/C_text_B4096.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir text --budget 4096
+results/route/imagenetr/C_meandiff_B4096.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir meandiff --budget 4096
+results/route/imagenetr/C_lda_B4096.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir lda --budget 4096
+results/route/imagenetr/C_head_B4096.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir head --budget 4096
+results/route/imagenetr/D_text_B4096.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir text --budget 4096
+results/route/imagenetr/D_head_B4096.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir head --budget 4096
+results/route/imagenetr/R0_risk_B4096.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --alloc_obj risk --budget 4096
+results/route/imagenetr/Rhead_risk_B4096.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir head --alloc_obj risk --budget 4096
+results/route/imagenetr/E3_pca16_B8192.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method uniform --b_fixed 16 --budget 8192
+results/route/imagenetr/A_ufill_B8192.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 8192
+results/route/imagenetr/B_drd_B8192.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --budget 8192
+results/route/imagenetr/Bintra_drd_B8192.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --alloc_scope class --budget 8192
+results/route/imagenetr/C_text_B8192.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir text --budget 8192
+results/route/imagenetr/C_meandiff_B8192.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir meandiff --budget 8192
+results/route/imagenetr/C_lda_B8192.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir lda --budget 8192
+results/route/imagenetr/C_head_B8192.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir head --budget 8192
+results/route/imagenetr/D_text_B8192.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir text --budget 8192
+results/route/imagenetr/D_head_B8192.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir head --budget 8192
+results/route/imagenetr/R0_risk_B8192.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --alloc_obj risk --budget 8192
+results/route/imagenetr/Rhead_risk_B8192.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir head --alloc_obj risk --budget 8192
+results/route/imagenetr/E3_pca16_B16384.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method uniform --b_fixed 16 --budget 16384
+results/route/imagenetr/A_ufill_B16384.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 16384
+results/route/imagenetr/B_drd_B16384.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --budget 16384
+results/route/imagenetr/Bintra_drd_B16384.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --alloc_scope class --budget 16384
+results/route/imagenetr/C_text_B16384.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir text --budget 16384
+results/route/imagenetr/C_meandiff_B16384.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir meandiff --budget 16384
+results/route/imagenetr/C_lda_B16384.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir lda --budget 16384
+results/route/imagenetr/C_head_B16384.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method ufill --alpha 10 --wdir head --budget 16384
+results/route/imagenetr/D_text_B16384.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir text --budget 16384
+results/route/imagenetr/D_head_B16384.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir head --budget 16384
+results/route/imagenetr/R0_risk_B16384.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 0 --alloc_obj risk --budget 16384
+results/route/imagenetr/Rhead_risk_B16384.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method drd --alpha 10 --wdir head --alloc_obj risk --budget 16384

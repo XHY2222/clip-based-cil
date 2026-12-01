@@ -1,0 +1,8 @@
+results/ours_tap/val6_cifar224_lowrank_tw0.json --dataset cifar224 --val 1 --prompt_epochs 3 --lr_p 1e-2 --comp lowrank --tw 0
+results/ours_tap/val6_cifar224_lowrank_tw1.json --dataset cifar224 --val 1 --prompt_epochs 3 --lr_p 1e-2 --comp lowrank --tw 1
+results/ours_tap/val6_cifar224_whiten_tw0.json --dataset cifar224 --val 1 --prompt_epochs 3 --lr_p 1e-2 --comp whiten --tw 0
+results/ours_tap/val6_cifar224_whiten_tw1.json --dataset cifar224 --val 1 --prompt_epochs 3 --lr_p 1e-2 --comp whiten --tw 1
+results/ours_tap/val6_imagenetr_lowrank_tw0.json --dataset imagenetr --val 1 --prompt_epochs 3 --lr_p 1e-2 --comp lowrank --tw 0
+results/ours_tap/val6_imagenetr_lowrank_tw1.json --dataset imagenetr --val 1 --prompt_epochs 3 --lr_p 1e-2 --comp lowrank --tw 1
+results/ours_tap/val6_imagenetr_whiten_tw0.json --dataset imagenetr --val 1 --prompt_epochs 3 --lr_p 1e-2 --comp whiten --tw 0
+results/ours_tap/val6_imagenetr_whiten_tw1.json --dataset imagenetr --val 1 --prompt_epochs 3 --lr_p 1e-2 --comp whiten --tw 1

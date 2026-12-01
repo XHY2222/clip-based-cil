@@ -1,0 +1,4 @@
+2 jobs, 2 slots
+done rc=0 results/ours_tap/test3_cifar224.json
+done rc=0 results/ours_tap/test3_imagenetr.json
+ALL DONE

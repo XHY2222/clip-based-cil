@@ -1,0 +1,10 @@
+8 jobs, 8 slots
+done rc=0 results/ours_tap/val8_imagenetr_deep_n5_e3_lr1e-2.json
+done rc=0 results/ours_tap/val8_imagenetr_deep_n10_e3_lr5e-3.json
+done rc=0 results/ours_tap/val8_imagenetr_shal_n20_e5_lr1e-2.json
+done rc=0 results/ours_tap/val8_imagenetr_deep_n10_e5_lr1e-2.json
+done rc=0 results/ours_tap/val8_cifar224_deep_n5_e3_lr1e-2.json
+done rc=0 results/ours_tap/val8_cifar224_deep_n10_e3_lr5e-3.json
+done rc=0 results/ours_tap/val8_cifar224_deep_n10_e5_lr1e-2.json
+done rc=0 results/ours_tap/val8_cifar224_shal_n20_e5_lr1e-2.json
+ALL DONE

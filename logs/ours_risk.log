@@ -1,0 +1,6 @@
+4 jobs, 4 slots
+done rc=0 results/ours_drd/cifar224_R1_risk_drd.json
+done rc=0 results/ours_drd/cifar224_R2_risk_uni.json
+done rc=0 results/ours_drd/imagenetr_R2_risk_uni.json
+done rc=0 results/ours_drd/imagenetr_R1_risk_drd.json
+ALL DONE

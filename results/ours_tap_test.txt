@@ -1,0 +1,3 @@
+results/ours_tap/test_cifar224_e3_lr1e-2.json --dataset cifar224 --val 0 --prompt_epochs 3 --lr_p 1e-2
+results/ours_tap/test_imagenetr_e3_lr1e-2.json --dataset imagenetr --val 0 --prompt_epochs 3 --lr_p 1e-2
+results/ours_tap/test_imagenetr_e5_lr5e-3.json --dataset imagenetr --val 0 --prompt_epochs 5 --lr_p 5e-3

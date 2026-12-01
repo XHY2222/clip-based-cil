@@ -1,0 +1,8 @@
+results/ours_tap/val2_cifar224_e3_lr1e-2.json --dataset cifar224 --val 1 --prompt_epochs 3 --lr_p 1e-2
+results/ours_tap/val2_cifar224_e5_lr5e-3.json --dataset cifar224 --val 1 --prompt_epochs 5 --lr_p 5e-3
+results/ours_tap/val2_cifar224_e5_lr1e-2.json --dataset cifar224 --val 1 --prompt_epochs 5 --lr_p 1e-2
+results/ours_tap/val2_cifar224_noprompt.json --dataset cifar224 --val 1 --no_prompt 1
+results/ours_tap/val2_imagenetr_e3_lr1e-2.json --dataset imagenetr --val 1 --prompt_epochs 3 --lr_p 1e-2
+results/ours_tap/val2_imagenetr_e5_lr5e-3.json --dataset imagenetr --val 1 --prompt_epochs 5 --lr_p 5e-3
+results/ours_tap/val2_imagenetr_e5_lr1e-2.json --dataset imagenetr --val 1 --prompt_epochs 5 --lr_p 1e-2
+results/ours_tap/val2_imagenetr_noprompt.json --dataset imagenetr --val 1 --no_prompt 1

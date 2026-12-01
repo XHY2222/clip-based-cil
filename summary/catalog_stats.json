@@ -1,0 +1,35 @@
+{
+  "json_files": 1442,
+  "indexed": 1442,
+  "parse_errors": [],
+  "by_phase": {
+    "c100": 66,
+    "c100s": 46,
+    "final_v4": 9,
+    "root_analysis": 1,
+    "imr": 61,
+    "ours_drd": 29,
+    "ours_tap": 62,
+    "ours_unified": 50,
+    "prompt2_c100": 26,
+    "prompt2_imr": 26,
+    "prompt_c100": 20,
+    "psmoke": 2,
+    "route": 126,
+    "route2": 138,
+    "route3": 248,
+    "smoke": 2,
+    "tap": 4,
+    "tap_val": 2,
+    "tune": 18,
+    "v2_c100": 84,
+    "v2_imr": 84,
+    "v3_c100": 169,
+    "v3_imr": 169
+  },
+  "by_role": {
+    "experiment": 1434,
+    "selection": 5,
+    "analysis_or_aggregate": 3
+  }
+}

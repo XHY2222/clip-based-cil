@@ -1,0 +1,3 @@
+train torch.Size([50000, 512])
+test torch.Size([10000, 512])
+zero-shot acc 0.7138000130653381

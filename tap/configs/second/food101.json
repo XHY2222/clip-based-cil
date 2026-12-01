@@ -1,0 +1,29 @@
+{
+  "dataset": "food101",
+  "protocol": "second",
+  "class_order_seed": 1993,
+  "torch_seed": 1,
+  "increments": [
+    50,
+    10,
+    10,
+    10,
+    10,
+    10
+  ],
+  "total_class_num": 100,
+  "templates": [
+    "a photo of {}, a type of food."
+  ],
+  "batch_size": 128,
+  "covariance_reg": 0.0005,
+  "gda_qda_shrinkage": 0.2,
+  "clip_poe_gamma": 0.625,
+  "clip_poe_gda_temperature": 0.4,
+  "clip_poe_text_temperature": 0.8,
+  "clip_poe_logit_scale": 100.0,
+  "template_weight_strength": 1.0,
+  "template_weight_epochs": 3,
+  "template_weight_lr": 0.05,
+  "template_weight_entropy": 0.01
+}

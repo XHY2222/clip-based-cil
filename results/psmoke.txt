@@ -1,0 +1,2 @@
+results/psmoke/noprompt_ufill4k.json --dataset cifar100 --method ufill --budget 4096 --no_prompt 1
+results/psmoke/prompt_ufill4k_e1.json --dataset cifar100 --method ufill --budget 4096 --epochs 1

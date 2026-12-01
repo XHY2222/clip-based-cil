@@ -1,0 +1,46 @@
+results/c100s/full_s1.json --dataset cifar100 --method full --seed 1
+results/c100s/diag_s1.json --dataset cifar100 --method diag --seed 1
+results/c100s/shared_s1.json --dataset cifar100 --method shared --seed 1
+results/c100s/uniform_B1024_s1.json --dataset cifar100 --method uniform --budget 1024 --seed 1
+results/c100s/uniformb8_B1024_s1.json --dataset cifar100 --method uniform --budget 1024 --b_fixed 8 --seed 1
+results/c100s/drd_a0_B1024_s1.json --dataset cifar100 --method drd --budget 1024 --alpha 0 --seed 1
+results/c100s/drd_a0_b8_B1024_s1.json --dataset cifar100 --method drd --budget 1024 --alpha 0 --b_fixed 8 --seed 1
+results/c100s/drd_text_a10_B1024_s1.json --dataset cifar100 --method drd --budget 1024 --alpha 10 --seed 1
+results/c100s/uniform_B2048_s1.json --dataset cifar100 --method uniform --budget 2048 --seed 1
+results/c100s/uniformb8_B2048_s1.json --dataset cifar100 --method uniform --budget 2048 --b_fixed 8 --seed 1
+results/c100s/drd_a0_B2048_s1.json --dataset cifar100 --method drd --budget 2048 --alpha 0 --seed 1
+results/c100s/drd_a0_b8_B2048_s1.json --dataset cifar100 --method drd --budget 2048 --alpha 0 --b_fixed 8 --seed 1
+results/c100s/drd_text_a10_B2048_s1.json --dataset cifar100 --method drd --budget 2048 --alpha 10 --seed 1
+results/c100s/uniform_B4096_s1.json --dataset cifar100 --method uniform --budget 4096 --seed 1
+results/c100s/uniformb8_B4096_s1.json --dataset cifar100 --method uniform --budget 4096 --b_fixed 8 --seed 1
+results/c100s/drd_a0_B4096_s1.json --dataset cifar100 --method drd --budget 4096 --alpha 0 --seed 1
+results/c100s/drd_a0_b8_B4096_s1.json --dataset cifar100 --method drd --budget 4096 --alpha 0 --b_fixed 8 --seed 1
+results/c100s/drd_text_a10_B4096_s1.json --dataset cifar100 --method drd --budget 4096 --alpha 10 --seed 1
+results/c100s/uniform_B8192_s1.json --dataset cifar100 --method uniform --budget 8192 --seed 1
+results/c100s/uniformb8_B8192_s1.json --dataset cifar100 --method uniform --budget 8192 --b_fixed 8 --seed 1
+results/c100s/drd_a0_B8192_s1.json --dataset cifar100 --method drd --budget 8192 --alpha 0 --seed 1
+results/c100s/drd_a0_b8_B8192_s1.json --dataset cifar100 --method drd --budget 8192 --alpha 0 --b_fixed 8 --seed 1
+results/c100s/drd_text_a10_B8192_s1.json --dataset cifar100 --method drd --budget 8192 --alpha 10 --seed 1
+results/c100s/full_s2.json --dataset cifar100 --method full --seed 2
+results/c100s/diag_s2.json --dataset cifar100 --method diag --seed 2
+results/c100s/shared_s2.json --dataset cifar100 --method shared --seed 2
+results/c100s/uniform_B1024_s2.json --dataset cifar100 --method uniform --budget 1024 --seed 2
+results/c100s/uniformb8_B1024_s2.json --dataset cifar100 --method uniform --budget 1024 --b_fixed 8 --seed 2
+results/c100s/drd_a0_B1024_s2.json --dataset cifar100 --method drd --budget 1024 --alpha 0 --seed 2
+results/c100s/drd_a0_b8_B1024_s2.json --dataset cifar100 --method drd --budget 1024 --alpha 0 --b_fixed 8 --seed 2
+results/c100s/drd_text_a10_B1024_s2.json --dataset cifar100 --method drd --budget 1024 --alpha 10 --seed 2
+results/c100s/uniform_B2048_s2.json --dataset cifar100 --method uniform --budget 2048 --seed 2
+results/c100s/uniformb8_B2048_s2.json --dataset cifar100 --method uniform --budget 2048 --b_fixed 8 --seed 2
+results/c100s/drd_a0_B2048_s2.json --dataset cifar100 --method drd --budget 2048 --alpha 0 --seed 2
+results/c100s/drd_a0_b8_B2048_s2.json --dataset cifar100 --method drd --budget 2048 --alpha 0 --b_fixed 8 --seed 2
+results/c100s/drd_text_a10_B2048_s2.json --dataset cifar100 --method drd --budget 2048 --alpha 10 --seed 2
+results/c100s/uniform_B4096_s2.json --dataset cifar100 --method uniform --budget 4096 --seed 2
+results/c100s/uniformb8_B4096_s2.json --dataset cifar100 --method uniform --budget 4096 --b_fixed 8 --seed 2
+results/c100s/drd_a0_B4096_s2.json --dataset cifar100 --method drd --budget 4096 --alpha 0 --seed 2
+results/c100s/drd_a0_b8_B4096_s2.json --dataset cifar100 --method drd --budget 4096 --alpha 0 --b_fixed 8 --seed 2
+results/c100s/drd_text_a10_B4096_s2.json --dataset cifar100 --method drd --budget 4096 --alpha 10 --seed 2
+results/c100s/uniform_B8192_s2.json --dataset cifar100 --method uniform --budget 8192 --seed 2
+results/c100s/uniformb8_B8192_s2.json --dataset cifar100 --method uniform --budget 8192 --b_fixed 8 --seed 2
+results/c100s/drd_a0_B8192_s2.json --dataset cifar100 --method drd --budget 8192 --alpha 0 --seed 2
+results/c100s/drd_a0_b8_B8192_s2.json --dataset cifar100 --method drd --budget 8192 --alpha 0 --b_fixed 8 --seed 2
+results/c100s/drd_text_a10_B8192_s2.json --dataset cifar100 --method drd --budget 8192 --alpha 10 --seed 2

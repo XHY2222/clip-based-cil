@@ -1,0 +1,20 @@
+results/prompt_c100/first_full.json --dataset cifar100 --method full --first_only 1 --epochs 3 --workers 4
+results/prompt_c100/first_mean.json --dataset cifar100 --method mean --first_only 1 --epochs 3 --workers 4
+results/prompt_c100/first_diag.json --dataset cifar100 --method diag --first_only 1 --epochs 3 --workers 4
+results/prompt_c100/first_ufillB2048.json --dataset cifar100 --method ufill --budget 2048 --first_only 1 --epochs 3 --workers 4
+results/prompt_c100/first_ufillB4096.json --dataset cifar100 --method ufill --budget 4096 --first_only 1 --epochs 3 --workers 4
+results/prompt_c100/first_ufillB8192.json --dataset cifar100 --method ufill --budget 8192 --first_only 1 --epochs 3 --workers 4
+results/prompt_c100/first_drdB4096.json --dataset cifar100 --method drd --budget 4096 --first_only 1 --epochs 3 --workers 4
+results/prompt_c100/first_ufillB4096_noqrot.json --dataset cifar100 --method ufill --budget 4096 --qrot 0 --first_only 1 --epochs 3 --workers 4
+results/prompt_c100/first_ufillB4096_m0.json --dataset cifar100 --method ufill --budget 4096 --first_only 1 --epochs 3 --margin 0 --workers 4
+results/prompt_c100/first_ufillB4096_e5.json --dataset cifar100 --method ufill --budget 4096 --first_only 1 --epochs 5 --workers 4
+results/prompt_c100/cont_lr1e-3_lam0_sdc0.json --dataset cifar100 --method ufill --budget 4096 --lr_p 1e-3 --lam_reg 0 --sdc 0 --epochs 3 --workers 4
+results/prompt_c100/cont_lr1e-3_lam0_sdc1.json --dataset cifar100 --method ufill --budget 4096 --lr_p 1e-3 --lam_reg 0 --sdc 1 --epochs 3 --workers 4
+results/prompt_c100/cont_lr1e-3_lam1_sdc0.json --dataset cifar100 --method ufill --budget 4096 --lr_p 1e-3 --lam_reg 1 --sdc 0 --epochs 3 --workers 4
+results/prompt_c100/cont_lr1e-3_lam1_sdc1.json --dataset cifar100 --method ufill --budget 4096 --lr_p 1e-3 --lam_reg 1 --sdc 1 --epochs 3 --workers 4
+results/prompt_c100/cont_lr1e-3_lam10_sdc0.json --dataset cifar100 --method ufill --budget 4096 --lr_p 1e-3 --lam_reg 10 --sdc 0 --epochs 3 --workers 4
+results/prompt_c100/cont_lr1e-3_lam10_sdc1.json --dataset cifar100 --method ufill --budget 4096 --lr_p 1e-3 --lam_reg 10 --sdc 1 --epochs 3 --workers 4
+results/prompt_c100/cont_lr2e-4_lam0_sdc0.json --dataset cifar100 --method ufill --budget 4096 --lr_p 2e-4 --lam_reg 0 --sdc 0 --epochs 3 --workers 4
+results/prompt_c100/cont_lr2e-4_lam0_sdc1.json --dataset cifar100 --method ufill --budget 4096 --lr_p 2e-4 --lam_reg 0 --sdc 1 --epochs 3 --workers 4
+results/prompt_c100/cont_lr1e-3_lam10_sdc1_scale.json --dataset cifar100 --method ufill --budget 4096 --lr_p 1e-3 --lam_reg 10 --sdc 1 --sdc_scale 1 --epochs 3 --workers 4
+results/prompt_c100/cont_lr1e-3_lam10_sdc1_full.json --dataset cifar100 --method full --lr_p 1e-3 --lam_reg 10 --sdc 1 --epochs 3 --workers 4

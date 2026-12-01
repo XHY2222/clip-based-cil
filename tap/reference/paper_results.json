@@ -1,0 +1,344 @@
+[
+  {
+    "protocol": "b0",
+    "dataset": "imagenetr",
+    "config": "configs/b0/imagenetr.json",
+    "average_accuracy": 88.06400000000001,
+    "final_accuracy": 83.05,
+    "stage_top1": [
+      96.52,
+      93.04,
+      91.28,
+      88.99,
+      87.4,
+      86.36,
+      85.43,
+      84.67,
+      83.9,
+      83.05
+    ],
+    "original_config_sha256": "7ff4b420498f487eb91b727d920c72b3a538e9d9e8987f39926be02cc06c8bb9",
+    "original_result_sha256": "2dc66e7e6fc705008d1ed79c47d2b16efe39a5138ed7816216ccb93e528875a3"
+  },
+  {
+    "protocol": "b0",
+    "dataset": "cifar224",
+    "config": "configs/b0/cifar224.json",
+    "average_accuracy": 89.844,
+    "final_accuracy": 84.15,
+    "stage_top1": [
+      98.4,
+      94.75,
+      93.2,
+      90.98,
+      89.58,
+      88.2,
+      87.89,
+      86.19,
+      85.1,
+      84.15
+    ],
+    "original_config_sha256": "53f56a72b9040074cd5852a7e2541a532b9f3136f78978669dad248497eca606",
+    "original_result_sha256": "daf1bb4810393fd286ce60f4d2a515c9154c0d4844c640a0f49a53c5b8fef382"
+  },
+  {
+    "protocol": "b0",
+    "dataset": "cub200",
+    "config": "configs/b0/cub200.json",
+    "average_accuracy": 88.355,
+    "final_accuracy": 82.76,
+    "stage_top1": [
+      96.46,
+      94.15,
+      91.8,
+      89.78,
+      88.11,
+      86.81,
+      85.59,
+      84.36,
+      83.73,
+      82.76
+    ],
+    "original_config_sha256": "0e8db3bdc6e2bd7c4348d90aee3d436dd808e6dba5e73371db7b9584da972f42",
+    "original_result_sha256": "c513588dbd7d036d30e06f1bce67af81df817ba8d55e5866712d2c975e1fbfff"
+  },
+  {
+    "protocol": "b0",
+    "dataset": "aircraft",
+    "config": "configs/b0/aircraft.json",
+    "average_accuracy": 73.238,
+    "final_accuracy": 64.63,
+    "stage_top1": [
+      88.69,
+      83.16,
+      78.41,
+      76.98,
+      74.19,
+      71.57,
+      67.82,
+      64.07,
+      62.86,
+      64.63
+    ],
+    "original_config_sha256": "e1a6605cbb2a67c34650bae647d69f22c60cb3f63bbd397a9796044f4834b70f",
+    "original_result_sha256": "03c856929c25a7e2a97c7bc1fafb24e21bfcec9c91fa21a45171153731c073b0"
+  },
+  {
+    "protocol": "b0",
+    "dataset": "cars",
+    "config": "configs/b0/cars.json",
+    "average_accuracy": 94.782,
+    "final_accuracy": 91.31,
+    "stage_top1": [
+      99.29,
+      98.91,
+      98.39,
+      95.23,
+      93.28,
+      93.52,
+      93.31,
+      92.56,
+      92.02,
+      91.31
+    ],
+    "original_config_sha256": "a3e07218a3bcc08d0393e593a6cd7fbb14b4f0ca75ccba2f57e52107fd3d829c",
+    "original_result_sha256": "009fa1cad0e2b2832811619592abc4c14a46f25253c207563ee8139ed8189d41"
+  },
+  {
+    "protocol": "b0",
+    "dataset": "food101",
+    "config": "configs/b0/food101.json",
+    "average_accuracy": 93.18900000000001,
+    "final_accuracy": 89.73,
+    "stage_top1": [
+      98.68,
+      96.26,
+      94.39,
+      93.86,
+      93.42,
+      92.61,
+      91.19,
+      91.03,
+      90.72,
+      89.73
+    ],
+    "original_config_sha256": "160b624c04b7f2002194023f2c2b65cfa9e3510b1fbcba7d762cc9702ceb3dfb",
+    "original_result_sha256": "82c0dc3e59c7911ed25874cdfb1277b69e77c6dc7d7fddb6426b557f16a10ae3"
+  },
+  {
+    "protocol": "b0",
+    "dataset": "objectnet",
+    "config": "configs/b0/objectnet.json",
+    "average_accuracy": 61.16,
+    "final_accuracy": 49.16,
+    "stage_top1": [
+      80.14,
+      73.24,
+      69.32,
+      63.09,
+      60.52,
+      57.62,
+      55.13,
+      52.37,
+      51.01,
+      49.16
+    ],
+    "original_config_sha256": "5b23f68b38746a6724391c0b814ce659f796c74f36b9684bc27b763ecf739f50",
+    "original_result_sha256": "b5eb29be7a93f976db55726b18f9f590b36ac1bdc8d6bf4c625b9b86d52df91b"
+  },
+  {
+    "protocol": "b0",
+    "dataset": "sun",
+    "config": "configs/b0/sun.json",
+    "average_accuracy": 87.083,
+    "final_accuracy": 81.67,
+    "stage_top1": [
+      94.88,
+      91.8,
+      91.4,
+      88.64,
+      86.96,
+      85.49,
+      84.22,
+      83.38,
+      82.39,
+      81.67
+    ],
+    "original_config_sha256": "aa670406441634313e79b6a896b7376cf8abceaf9f4cb44edd30e53a0756d7f5",
+    "original_result_sha256": "4488adb886d5601506b9579717f44ccdf11dad1bcc712681965c70cbf34421a8"
+  },
+  {
+    "protocol": "b0",
+    "dataset": "ucf101",
+    "config": "configs/b0/ucf101.json",
+    "average_accuracy": 99.03,
+    "final_accuracy": 98.52,
+    "stage_top1": [
+      99.21,
+      99.42,
+      99.37,
+      99.13,
+      99.16,
+      98.97,
+      98.85,
+      98.85,
+      98.82,
+      98.52
+    ],
+    "original_config_sha256": "30793ffefcc2cadd874ed5ea46a928dc8510a7089edc1a3299ec352418af0181",
+    "original_result_sha256": "f70377b4d71eb4e4acdadaa5fee48264dea8a3cc4e07d8bf2f56562b18b1b3ea"
+  },
+  {
+    "protocol": "second",
+    "dataset": "imagenetr",
+    "config": "configs/second/imagenetr.json",
+    "average_accuracy": 85.20833333333333,
+    "final_accuracy": 83.27,
+    "stage_top1": [
+      87.3,
+      86.34,
+      85.6,
+      84.81,
+      83.93,
+      83.27
+    ],
+    "original_config_sha256": "3b008a1ff51d758c59db681545f17d6045e79663838c9d02c061e5d4b13dd208",
+    "original_result_sha256": "1ae65a67587a69050a72cf4178a2ecd81a76410d217d1bc49dfb4e67c334ab3d"
+  },
+  {
+    "protocol": "second",
+    "dataset": "cifar224",
+    "config": "configs/second/cifar224.json",
+    "average_accuracy": 86.85833333333333,
+    "final_accuracy": 84.19,
+    "stage_top1": [
+      89.54,
+      88.3,
+      87.91,
+      86.14,
+      85.07,
+      84.19
+    ],
+    "original_config_sha256": "2ac48876602073bd235e75a80889722301e4030fd3a939fdfd5fe120f3e29d76",
+    "original_result_sha256": "82edc9fddcfbf1ab9d885fe0e841b2481d97986358e5a9e97f11ddbc0dcc46d9"
+  },
+  {
+    "protocol": "second",
+    "dataset": "cub200",
+    "config": "configs/second/cub200.json",
+    "average_accuracy": 85.15833333333333,
+    "final_accuracy": 82.53,
+    "stage_top1": [
+      88.21,
+      86.81,
+      85.44,
+      84.31,
+      83.65,
+      82.53
+    ],
+    "original_config_sha256": "1c62578f0ea6891fcb78eda3c63ca5aa83ec9a10476b2fe5b440c9a7e5ad0e94",
+    "original_result_sha256": "3dbd1c9e51f89338ff690f26b30f595286ca35302b165b6679fb8de783f0e0a3"
+  },
+  {
+    "protocol": "second",
+    "dataset": "aircraft",
+    "config": "configs/second/aircraft.json",
+    "average_accuracy": 67.55333333333333,
+    "final_accuracy": 64.78,
+    "stage_top1": [
+      73.95,
+      71.52,
+      68.04,
+      64.07,
+      62.96,
+      64.78
+    ],
+    "original_config_sha256": "65a5604643651e3dfa8022957a59322375e67d30d306a28f885708fe0fb26f99",
+    "original_result_sha256": "04592baa41b2ec14a1e1dbc8effb17c9a32d8ad0a2304b5003060dbb82a48aea"
+  },
+  {
+    "protocol": "second",
+    "dataset": "cars",
+    "config": "configs/second/cars.json",
+    "average_accuracy": 92.76333333333334,
+    "final_accuracy": 91.33,
+    "stage_top1": [
+      93.38,
+      93.64,
+      93.34,
+      92.77,
+      92.12,
+      91.33
+    ],
+    "original_config_sha256": "2b8eedc573e214acce20f9a3d0a777a824bfc40fad8209c806a30f2028602888",
+    "original_result_sha256": "e8dd7cb8cd4564dbf03a001dbdeb04a15ac0490a4a6deb0fde65c60f137b7ded"
+  },
+  {
+    "protocol": "second",
+    "dataset": "food101",
+    "config": "configs/second/food101.json",
+    "average_accuracy": 91.455,
+    "final_accuracy": 89.72,
+    "stage_top1": [
+      93.48,
+      92.63,
+      91.19,
+      91.02,
+      90.69,
+      89.72
+    ],
+    "original_config_sha256": "b202c993b13efa88fda78fe5c37de111abc56a6a8955fcbdaada9e016e3e01ee",
+    "original_result_sha256": "dcbfda1a5b7f0e90544b87054d464199b815606b6835b5550b0089ee9c531bbf"
+  },
+  {
+    "protocol": "second",
+    "dataset": "objectnet",
+    "config": "configs/second/objectnet.json",
+    "average_accuracy": 54.36333333333333,
+    "final_accuracy": 48.9,
+    "stage_top1": [
+      60.8,
+      57.88,
+      55.15,
+      52.39,
+      51.06,
+      48.9
+    ],
+    "original_config_sha256": "eac24fdfd635f6c0a53d54cc1885e22d7878697db7d4b397fbeeda66a33830f7",
+    "original_result_sha256": "4d342d5c31a3f00914fab8cfdad8d08abf012168243c9f4c8014990cb4214111"
+  },
+  {
+    "protocol": "second",
+    "dataset": "sun",
+    "config": "configs/second/sun.json",
+    "average_accuracy": 84.18833333333333,
+    "final_accuracy": 81.81,
+    "stage_top1": [
+      87.18,
+      85.7,
+      84.37,
+      83.55,
+      82.52,
+      81.81
+    ],
+    "original_config_sha256": "6a7cf22f1dde642e02b8f48be485fdc69c7e74c8628587c4aa4341aa5c8ca18e",
+    "original_result_sha256": "a7ab5ef5b6426c749e6b463c64c675ee9e9e87b0494af1f086f0edd0b6e38970"
+  },
+  {
+    "protocol": "second",
+    "dataset": "ucf101",
+    "config": "configs/second/ucf101.json",
+    "average_accuracy": 98.91499999999999,
+    "final_accuracy": 98.64,
+    "stage_top1": [
+      99.08,
+      98.97,
+      98.9,
+      98.99,
+      98.91,
+      98.64
+    ],
+    "original_config_sha256": "c638f07aceba8f87aa94c661a6d29e390849b096cfddf708879c5366782ac45b",
+    "original_result_sha256": "0337265f602e9fd1440d1cc850b92337b73c085114910de8cbe620625d3e1bc3"
+  }
+]

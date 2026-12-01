@@ -1,0 +1,65 @@
+results/v2_c100/full.json --dataset cifar100 --method full
+results/v2_c100/diag.json --dataset cifar100 --method diag
+results/v2_c100/shared.json --dataset cifar100 --method shared
+results/v2_c100/mean_base.json --dataset cifar100 --method mean :
+results/v2_c100/ufill_base_B1024.json --dataset cifar100 --method ufill --budget 1024 :
+results/v2_c100/drd_base_B1024.json --dataset cifar100 --method drd --budget 1024 --alpha 0 :
+results/v2_c100/ufill_base_B2048.json --dataset cifar100 --method ufill --budget 2048 :
+results/v2_c100/drd_base_B2048.json --dataset cifar100 --method drd --budget 2048 --alpha 0 :
+results/v2_c100/ufill_base_B4096.json --dataset cifar100 --method ufill --budget 4096 :
+results/v2_c100/drd_base_B4096.json --dataset cifar100 --method drd --budget 4096 --alpha 0 :
+results/v2_c100/ufill_base_B8192.json --dataset cifar100 --method ufill --budget 8192 :
+results/v2_c100/drd_base_B8192.json --dataset cifar100 --method drd --budget 8192 --alpha 0 :
+results/v2_c100/ufill_base_B16384.json --dataset cifar100 --method ufill --budget 16384 :
+results/v2_c100/drd_base_B16384.json --dataset cifar100 --method drd --budget 16384 --alpha 0 :
+results/v2_c100/mean_mo.json --dataset cifar100 --method mean --mu_out 1
+results/v2_c100/ufill_mo_B1024.json --dataset cifar100 --method ufill --budget 1024 --mu_out 1
+results/v2_c100/drd_mo_B1024.json --dataset cifar100 --method drd --budget 1024 --alpha 0 --mu_out 1
+results/v2_c100/ufill_mo_B2048.json --dataset cifar100 --method ufill --budget 2048 --mu_out 1
+results/v2_c100/drd_mo_B2048.json --dataset cifar100 --method drd --budget 2048 --alpha 0 --mu_out 1
+results/v2_c100/ufill_mo_B4096.json --dataset cifar100 --method ufill --budget 4096 --mu_out 1
+results/v2_c100/drd_mo_B4096.json --dataset cifar100 --method drd --budget 4096 --alpha 0 --mu_out 1
+results/v2_c100/ufill_mo_B8192.json --dataset cifar100 --method ufill --budget 8192 --mu_out 1
+results/v2_c100/drd_mo_B8192.json --dataset cifar100 --method drd --budget 8192 --alpha 0 --mu_out 1
+results/v2_c100/ufill_mo_B16384.json --dataset cifar100 --method ufill --budget 16384 --mu_out 1
+results/v2_c100/drd_mo_B16384.json --dataset cifar100 --method drd --budget 16384 --alpha 0 --mu_out 1
+results/v2_c100/mean_rot.json --dataset cifar100 --method mean --rot 1
+results/v2_c100/ufill_rot_B1024.json --dataset cifar100 --method ufill --budget 1024 --rot 1
+results/v2_c100/drd_rot_B1024.json --dataset cifar100 --method drd --budget 1024 --alpha 0 --rot 1
+results/v2_c100/ufill_rot_B2048.json --dataset cifar100 --method ufill --budget 2048 --rot 1
+results/v2_c100/drd_rot_B2048.json --dataset cifar100 --method drd --budget 2048 --alpha 0 --rot 1
+results/v2_c100/ufill_rot_B4096.json --dataset cifar100 --method ufill --budget 4096 --rot 1
+results/v2_c100/drd_rot_B4096.json --dataset cifar100 --method drd --budget 4096 --alpha 0 --rot 1
+results/v2_c100/ufill_rot_B8192.json --dataset cifar100 --method ufill --budget 8192 --rot 1
+results/v2_c100/drd_rot_B8192.json --dataset cifar100 --method drd --budget 8192 --alpha 0 --rot 1
+results/v2_c100/ufill_rot_B16384.json --dataset cifar100 --method ufill --budget 16384 --rot 1
+results/v2_c100/drd_rot_B16384.json --dataset cifar100 --method drd --budget 16384 --alpha 0 --rot 1
+results/v2_c100/mean_rotmo.json --dataset cifar100 --method mean --rot 1 --mu_out 1
+results/v2_c100/ufill_rotmo_B1024.json --dataset cifar100 --method ufill --budget 1024 --rot 1 --mu_out 1
+results/v2_c100/drd_rotmo_B1024.json --dataset cifar100 --method drd --budget 1024 --alpha 0 --rot 1 --mu_out 1
+results/v2_c100/ufill_rotmo_B2048.json --dataset cifar100 --method ufill --budget 2048 --rot 1 --mu_out 1
+results/v2_c100/drd_rotmo_B2048.json --dataset cifar100 --method drd --budget 2048 --alpha 0 --rot 1 --mu_out 1
+results/v2_c100/ufill_rotmo_B4096.json --dataset cifar100 --method ufill --budget 4096 --rot 1 --mu_out 1
+results/v2_c100/drd_rotmo_B4096.json --dataset cifar100 --method drd --budget 4096 --alpha 0 --rot 1 --mu_out 1
+results/v2_c100/ufill_rotmo_B8192.json --dataset cifar100 --method ufill --budget 8192 --rot 1 --mu_out 1
+results/v2_c100/drd_rotmo_B8192.json --dataset cifar100 --method drd --budget 8192 --alpha 0 --rot 1 --mu_out 1
+results/v2_c100/ufill_rotmo_B16384.json --dataset cifar100 --method ufill --budget 16384 --rot 1 --mu_out 1
+results/v2_c100/drd_rotmo_B16384.json --dataset cifar100 --method drd --budget 16384 --alpha 0 --rot 1 --mu_out 1
+results/v2_c100/ufillb4_rot_B1024.json --dataset cifar100 --method ufill --budget 1024 --b_fixed 4 --rot 1
+results/v2_c100/ufillb8_rot_B1024.json --dataset cifar100 --method ufill --budget 1024 --b_fixed 8 --rot 1
+results/v2_c100/drdtext10_rot_B1024.json --dataset cifar100 --method drd --budget 1024 --alpha 10 --rot 1
+results/v2_c100/ufillb4_rot_B2048.json --dataset cifar100 --method ufill --budget 2048 --b_fixed 4 --rot 1
+results/v2_c100/ufillb8_rot_B2048.json --dataset cifar100 --method ufill --budget 2048 --b_fixed 8 --rot 1
+results/v2_c100/drdtext10_rot_B2048.json --dataset cifar100 --method drd --budget 2048 --alpha 10 --rot 1
+results/v2_c100/ufillb4_rot_B4096.json --dataset cifar100 --method ufill --budget 4096 --b_fixed 4 --rot 1
+results/v2_c100/ufillb8_rot_B4096.json --dataset cifar100 --method ufill --budget 4096 --b_fixed 8 --rot 1
+results/v2_c100/drdtext10_rot_B4096.json --dataset cifar100 --method drd --budget 4096 --alpha 10 --rot 1
+results/v2_c100/ufillb4_rot_B8192.json --dataset cifar100 --method ufill --budget 8192 --b_fixed 4 --rot 1
+results/v2_c100/ufillb8_rot_B8192.json --dataset cifar100 --method ufill --budget 8192 --b_fixed 8 --rot 1
+results/v2_c100/drdtext10_rot_B8192.json --dataset cifar100 --method drd --budget 8192 --alpha 10 --rot 1
+results/v2_c100/ufillb4_rot_B16384.json --dataset cifar100 --method ufill --budget 16384 --b_fixed 4 --rot 1
+results/v2_c100/ufillb8_rot_B16384.json --dataset cifar100 --method ufill --budget 16384 --b_fixed 8 --rot 1
+results/v2_c100/drdtext10_rot_B16384.json --dataset cifar100 --method drd --budget 16384 --alpha 10 --rot 1
+results/v2_c100/ufill_rot_B2048_ls16.json --dataset cifar100 --method ufill --budget 2048 --rot 1 --logit_scale 16
+results/v2_c100/ufill_rot_B4096_ls16.json --dataset cifar100 --method ufill --budget 4096 --rot 1 --logit_scale 16
+results/v2_c100/full_ls16.json --dataset cifar100 --method full --logit_scale 16

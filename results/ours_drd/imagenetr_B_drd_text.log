@@ -1,0 +1,15 @@
+[t0] seen=20 text=94.63 best(32768)=B32768_a0.25_Tv1.5_Tt0.25_g0.7:97.82 (52s)
+[t1] seen=40 text=89.78 best(32768)=B32768_a0.25_Tv1.0_Tt0.25_g0.7:93.64 (76s)
+[t2] seen=60 text=87.55 best(32768)=B32768_a0.25_Tv1.0_Tt0.32_g0.7:92.63 (100s)
+[t3] seen=80 text=84.99 best(32768)=B32768_a0.05_Tv1.5_Tt0.25_g0.6:90.23 (128s)
+[t4] seen=100 text=82.58 best(32768)=B32768_a0.1_Tv1.0_Tt0.4_g0.7:88.14 (160s)
+[t5] seen=120 text=81.59 best(32768)=B32768_a0.1_Tv1.5_Tt0.4_g0.6:87.22 (202s)
+[t6] seen=140 text=80.35 best(32768)=B32768_a0.05_Tv1.0_Tt0.32_g0.7:86.17 (249s)
+[t7] seen=160 text=79.02 best(32768)=B32768_a0.1_Tv0.64_Tt0.25_g0.7:85.98 (310s)
+[t8] seen=180 text=78.10 best(32768)=B32768_a0.1_Tv0.64_Tt0.25_g0.7:85.19 (377s)
+Traceback (most recent call last):
+  File "/user/xiaohuiyu/clip-based-cil/code/ours_tap.py", line 358, in <module>
+    vis = (-0.5 * (z ** 2).sum(1) - torch.log(Lc.diagonal(dim1=-2, dim2=-1)).sum(-1, keepdim=True)).t().float()  # N x C
+  File "/usr/local/lib/python3.10/dist-packages/torch/_tensor.py", line 39, in wrapped
+    return f(*args, **kwargs)
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 4.58 GiB. GPU 0 has a total capacity of 79.18 GiB of which 2.88 GiB is free. Process 453 has 23.29 GiB memory in use. Including non-PyTorch memory, this process has 15.95 GiB memory in use. Process 451 has 37.03 GiB memory in use. Of the allocated memory 11.02 GiB is allocated by PyTorch, and 3.92 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

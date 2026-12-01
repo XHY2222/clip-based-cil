@@ -1,0 +1,42 @@
+results/route3/cifar224/dec_qmu4_full.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method full --oracle qmu_fullcov --b_mu 4
+results/route3/cifar224/bmu4_A_s0_B1024.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 0 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 1024 --b_mu 4
+results/route3/cifar224/bmu4_A_s0_B2048.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 0 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 2048 --b_mu 4
+results/route3/cifar224/bmu4_A_s0_B4096.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 0 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 4096 --b_mu 4
+results/route3/cifar224/bmu4_A_s1_B1024.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 1024 --b_mu 4
+results/route3/cifar224/bmu4_A_s1_B2048.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 2048 --b_mu 4
+results/route3/cifar224/bmu4_A_s1_B4096.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 4096 --b_mu 4
+results/route3/cifar224/dec_qmu5_full.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method full --oracle qmu_fullcov --b_mu 5
+results/route3/cifar224/bmu5_A_s0_B1024.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 0 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 1024 --b_mu 5
+results/route3/cifar224/bmu5_A_s0_B2048.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 0 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 2048 --b_mu 5
+results/route3/cifar224/bmu5_A_s0_B4096.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 0 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 4096 --b_mu 5
+results/route3/cifar224/bmu5_A_s1_B1024.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 1024 --b_mu 5
+results/route3/cifar224/bmu5_A_s1_B2048.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 2048 --b_mu 5
+results/route3/cifar224/bmu5_A_s1_B4096.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 4096 --b_mu 5
+results/route3/cifar224/dec_qmu6_full.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method full --oracle qmu_fullcov --b_mu 6
+results/route3/cifar224/bmu6_A_s0_B1024.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 0 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 1024 --b_mu 6
+results/route3/cifar224/bmu6_A_s0_B2048.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 0 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 2048 --b_mu 6
+results/route3/cifar224/bmu6_A_s0_B4096.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 0 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 4096 --b_mu 6
+results/route3/cifar224/bmu6_A_s1_B1024.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 1024 --b_mu 6
+results/route3/cifar224/bmu6_A_s1_B2048.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 2048 --b_mu 6
+results/route3/cifar224/bmu6_A_s1_B4096.json --dataset cifar224 --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 4096 --b_mu 6
+results/route3/imagenetr/dec_qmu4_full.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method full --oracle qmu_fullcov --b_mu 4
+results/route3/imagenetr/bmu4_A_s0_B1024.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 0 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 1024 --b_mu 4
+results/route3/imagenetr/bmu4_A_s0_B2048.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 0 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 2048 --b_mu 4
+results/route3/imagenetr/bmu4_A_s0_B4096.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 0 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 4096 --b_mu 4
+results/route3/imagenetr/bmu4_A_s1_B1024.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 1024 --b_mu 4
+results/route3/imagenetr/bmu4_A_s1_B2048.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 2048 --b_mu 4
+results/route3/imagenetr/bmu4_A_s1_B4096.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 4096 --b_mu 4
+results/route3/imagenetr/dec_qmu5_full.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method full --oracle qmu_fullcov --b_mu 5
+results/route3/imagenetr/bmu5_A_s0_B1024.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 0 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 1024 --b_mu 5
+results/route3/imagenetr/bmu5_A_s0_B2048.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 0 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 2048 --b_mu 5
+results/route3/imagenetr/bmu5_A_s0_B4096.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 0 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 4096 --b_mu 5
+results/route3/imagenetr/bmu5_A_s1_B1024.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 1024 --b_mu 5
+results/route3/imagenetr/bmu5_A_s1_B2048.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 2048 --b_mu 5
+results/route3/imagenetr/bmu5_A_s1_B4096.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 4096 --b_mu 5
+results/route3/imagenetr/dec_qmu6_full.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --qda 0 --qrot 1 --method full --oracle qmu_fullcov --b_mu 6
+results/route3/imagenetr/bmu6_A_s0_B1024.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 0 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 1024 --b_mu 6
+results/route3/imagenetr/bmu6_A_s0_B2048.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 0 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 2048 --b_mu 6
+results/route3/imagenetr/bmu6_A_s0_B4096.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 0 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 4096 --b_mu 6
+results/route3/imagenetr/bmu6_A_s1_B1024.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 1024 --b_mu 6
+results/route3/imagenetr/bmu6_A_s1_B2048.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 2048 --b_mu 6
+results/route3/imagenetr/bmu6_A_s1_B4096.json --dataset imagenetr --feat laion_tap --identity_order 1 --tasks 10 --val 1 --val_seed 1 --qda 0 --qrot 1 --method ufill --alpha 0 --budget 4096 --b_mu 6

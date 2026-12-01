@@ -1,0 +1,35 @@
+{
+  "dataset": "imagenetr",
+  "protocol": "second",
+  "class_order_seed": 1993,
+  "torch_seed": 1,
+  "increments": [
+    100,
+    20,
+    20,
+    20,
+    20,
+    20
+  ],
+  "total_class_num": 200,
+  "templates": [
+    "itap of a {}.",
+    "a bad photo of the {}.",
+    "a origami {}.",
+    "a photo of the large {}.",
+    "a {} in a video game.",
+    "art of the {}.",
+    "a photo of the small {}."
+  ],
+  "batch_size": 128,
+  "covariance_reg": 0.001,
+  "gda_qda_shrinkage": 0.1,
+  "clip_poe_gamma": 0.475,
+  "clip_poe_gda_temperature": 0.4,
+  "clip_poe_text_temperature": 0.32,
+  "clip_poe_logit_scale": 100.0,
+  "template_weight_strength": 1.0,
+  "template_weight_epochs": 3,
+  "template_weight_lr": 0.03,
+  "template_weight_entropy": 0.0033333333333333335
+}

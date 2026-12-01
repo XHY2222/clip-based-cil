@@ -1,0 +1,1 @@
+{"error":{"message":"服务器内部错误：上游服务错误[503]: {\"error\":{\"message\":\"No available channel for model gemini-4-neon under group aistudio (distributor) (request id: 202611230933592903866228268d9d6mmnb2HhH)\",\"type\":\"new_api_error\",\"param\":\"\",\"code\":\"model_not_found\"}}","type":"api_error","code":"102503","conv_id":"lyBIddOeHo2I08vMEWLyN"}}

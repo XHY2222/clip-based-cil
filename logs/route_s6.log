@@ -1,0 +1,12 @@
+10 jobs, 5 slots
+done rc=0 results/route3/cifar224/dec_exactmu_A_B2048.json
+done rc=0 results/route3/cifar224/dec_exactmu_A_B4096.json
+done rc=0 results/route3/cifar224/dec_exactmu_A_B1024.json
+done rc=0 results/route3/cifar224/dec_exactmu_A_B8192.json
+done rc=0 results/route3/cifar224/dec_qmu_full.json
+done rc=0 results/route3/imagenetr/dec_exactmu_A_B1024.json
+done rc=0 results/route3/imagenetr/dec_exactmu_A_B2048.json
+done rc=0 results/route3/imagenetr/dec_exactmu_A_B4096.json
+done rc=0 results/route3/imagenetr/dec_exactmu_A_B8192.json
+done rc=0 results/route3/imagenetr/dec_qmu_full.json
+ALL DONE

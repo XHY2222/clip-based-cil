@@ -1,0 +1,638 @@
+[
+  {
+    "module": "low_bit_high_rank_minus_fp16",
+    "dataset": "cifar224",
+    "budget_bytes": 1024,
+    "split": "validation",
+    "mean_delta_pp": 3.6233325799306235,
+    "positive_count": 6,
+    "count": 6,
+    "cells": [
+      {
+        "training_seed": 1993,
+        "validation_split": 0,
+        "delta_final_pp": 3.299999237060547,
+        "positive_source": "results/route/cifar224/A_ufill_B1024.json",
+        "baseline_source": "results/route/cifar224/E3_pca16_B1024.json"
+      },
+      {
+        "training_seed": 1993,
+        "validation_split": 1,
+        "delta_final_pp": 4.079997539520264,
+        "positive_source": "results/route2/cifar224/s1_A_B1024.json",
+        "baseline_source": "results/route2/cifar224/s1_E3_B1024.json"
+      },
+      {
+        "training_seed": 1994,
+        "validation_split": 0,
+        "delta_final_pp": 3.2600045204162598,
+        "positive_source": "results/route3/cifar224/seed1994_A_s0_B1024.json",
+        "baseline_source": "results/route3/cifar224/seed1994_E3_s0_B1024.json"
+      },
+      {
+        "training_seed": 1994,
+        "validation_split": 1,
+        "delta_final_pp": 3.939998149871826,
+        "positive_source": "results/route3/cifar224/seed1994_A_s1_B1024.json",
+        "baseline_source": "results/route3/cifar224/seed1994_E3_s1_B1024.json"
+      },
+      {
+        "training_seed": 1995,
+        "validation_split": 0,
+        "delta_final_pp": 3.2199978828430176,
+        "positive_source": "results/route3/cifar224/seed1995_A_s0_B1024.json",
+        "baseline_source": "results/route3/cifar224/seed1995_E3_s0_B1024.json"
+      },
+      {
+        "training_seed": 1995,
+        "validation_split": 1,
+        "delta_final_pp": 3.939998149871826,
+        "positive_source": "results/route3/cifar224/seed1995_A_s1_B1024.json",
+        "baseline_source": "results/route3/cifar224/seed1995_E3_s1_B1024.json"
+      }
+    ]
+  },
+  {
+    "module": "low_bit_high_rank_minus_fp16",
+    "dataset": "cifar224",
+    "budget_bytes": 2048,
+    "split": "validation",
+    "mean_delta_pp": 3.3100008964538574,
+    "positive_count": 6,
+    "count": 6,
+    "cells": [
+      {
+        "training_seed": 1993,
+        "validation_split": 0,
+        "delta_final_pp": 3.479999303817749,
+        "positive_source": "results/route/cifar224/A_ufill_B2048.json",
+        "baseline_source": "results/route/cifar224/E3_pca16_B2048.json"
+      },
+      {
+        "training_seed": 1993,
+        "validation_split": 1,
+        "delta_final_pp": 3.200000524520874,
+        "positive_source": "results/route2/cifar224/s1_A_B2048.json",
+        "baseline_source": "results/route2/cifar224/s1_E3_B2048.json"
+      },
+      {
+        "training_seed": 1994,
+        "validation_split": 0,
+        "delta_final_pp": 3.50000262260437,
+        "positive_source": "results/route3/cifar224/seed1994_A_s0_B2048.json",
+        "baseline_source": "results/route3/cifar224/seed1994_E3_s0_B2048.json"
+      },
+      {
+        "training_seed": 1994,
+        "validation_split": 1,
+        "delta_final_pp": 3.2600045204162598,
+        "positive_source": "results/route3/cifar224/seed1994_A_s1_B2048.json",
+        "baseline_source": "results/route3/cifar224/seed1994_E3_s1_B2048.json"
+      },
+      {
+        "training_seed": 1995,
+        "validation_split": 0,
+        "delta_final_pp": 3.2199978828430176,
+        "positive_source": "results/route3/cifar224/seed1995_A_s0_B2048.json",
+        "baseline_source": "results/route3/cifar224/seed1995_E3_s0_B2048.json"
+      },
+      {
+        "training_seed": 1995,
+        "validation_split": 1,
+        "delta_final_pp": 3.200000524520874,
+        "positive_source": "results/route3/cifar224/seed1995_A_s1_B2048.json",
+        "baseline_source": "results/route3/cifar224/seed1995_E3_s1_B2048.json"
+      }
+    ]
+  },
+  {
+    "module": "low_bit_high_rank_minus_fp16",
+    "dataset": "cifar224",
+    "budget_bytes": 4096,
+    "split": "validation",
+    "mean_delta_pp": 2.8366665045420327,
+    "positive_count": 6,
+    "count": 6,
+    "cells": [
+      {
+        "training_seed": 1993,
+        "validation_split": 0,
+        "delta_final_pp": 2.7599990367889404,
+        "positive_source": "results/route/cifar224/A_ufill_B4096.json",
+        "baseline_source": "results/route/cifar224/E3_pca16_B4096.json"
+      },
+      {
+        "training_seed": 1993,
+        "validation_split": 1,
+        "delta_final_pp": 2.799999713897705,
+        "positive_source": "results/route2/cifar224/s1_A_B4096.json",
+        "baseline_source": "results/route2/cifar224/s1_E3_B4096.json"
+      },
+      {
+        "training_seed": 1994,
+        "validation_split": 0,
+        "delta_final_pp": 2.8800010681152344,
+        "positive_source": "results/route3/cifar224/seed1994_A_s0_B4096.json",
+        "baseline_source": "results/route3/cifar224/seed1994_E3_s0_B4096.json"
+      },
+      {
+        "training_seed": 1994,
+        "validation_split": 1,
+        "delta_final_pp": 2.9799997806549072,
+        "positive_source": "results/route3/cifar224/seed1994_A_s1_B4096.json",
+        "baseline_source": "results/route3/cifar224/seed1994_E3_s1_B4096.json"
+      },
+      {
+        "training_seed": 1995,
+        "validation_split": 0,
+        "delta_final_pp": 2.8400003910064697,
+        "positive_source": "results/route3/cifar224/seed1995_A_s0_B4096.json",
+        "baseline_source": "results/route3/cifar224/seed1995_E3_s0_B4096.json"
+      },
+      {
+        "training_seed": 1995,
+        "validation_split": 1,
+        "delta_final_pp": 2.7599990367889404,
+        "positive_source": "results/route3/cifar224/seed1995_A_s1_B4096.json",
+        "baseline_source": "results/route3/cifar224/seed1995_E3_s1_B4096.json"
+      }
+    ]
+  },
+  {
+    "module": "low_bit_high_rank_minus_fp16",
+    "dataset": "cifar224",
+    "budget_bytes": 8192,
+    "split": "validation",
+    "mean_delta_pp": 1.5566656986872356,
+    "positive_count": 6,
+    "count": 6,
+    "cells": [
+      {
+        "training_seed": 1993,
+        "validation_split": 0,
+        "delta_final_pp": 1.6200006008148193,
+        "positive_source": "results/route/cifar224/A_ufill_B8192.json",
+        "baseline_source": "results/route/cifar224/E3_pca16_B8192.json"
+      },
+      {
+        "training_seed": 1993,
+        "validation_split": 1,
+        "delta_final_pp": 1.53999924659729,
+        "positive_source": "results/route2/cifar224/s1_A_B8192.json",
+        "baseline_source": "results/route2/cifar224/s1_E3_B8192.json"
+      },
+      {
+        "training_seed": 1994,
+        "validation_split": 0,
+        "delta_final_pp": 1.3799965381622314,
+        "positive_source": "results/route3/cifar224/seed1994_A_s0_B8192.json",
+        "baseline_source": "results/route3/cifar224/seed1994_E3_s0_B8192.json"
+      },
+      {
+        "training_seed": 1994,
+        "validation_split": 1,
+        "delta_final_pp": 1.7799973487854004,
+        "positive_source": "results/route3/cifar224/seed1994_A_s1_B8192.json",
+        "baseline_source": "results/route3/cifar224/seed1994_E3_s1_B8192.json"
+      },
+      {
+        "training_seed": 1995,
+        "validation_split": 0,
+        "delta_final_pp": 1.4200031757354736,
+        "positive_source": "results/route3/cifar224/seed1995_A_s0_B8192.json",
+        "baseline_source": "results/route3/cifar224/seed1995_E3_s0_B8192.json"
+      },
+      {
+        "training_seed": 1995,
+        "validation_split": 1,
+        "delta_final_pp": 1.5999972820281982,
+        "positive_source": "results/route3/cifar224/seed1995_A_s1_B8192.json",
+        "baseline_source": "results/route3/cifar224/seed1995_E3_s1_B8192.json"
+      }
+    ]
+  },
+  {
+    "module": "low_bit_high_rank_minus_fp16",
+    "dataset": "imagenetr",
+    "budget_bytes": 1024,
+    "split": "validation",
+    "mean_delta_pp": 3.9550364017486572,
+    "positive_count": 6,
+    "count": 6,
+    "cells": [
+      {
+        "training_seed": 1993,
+        "validation_split": 0,
+        "delta_final_pp": 4.079931974411011,
+        "positive_source": "results/route/imagenetr/A_ufill_B1024.json",
+        "baseline_source": "results/route/imagenetr/E3_pca16_B1024.json"
+      },
+      {
+        "training_seed": 1993,
+        "validation_split": 1,
+        "delta_final_pp": 3.8301408290863037,
+        "positive_source": "results/route2/imagenetr/s1_A_B1024.json",
+        "baseline_source": "results/route2/imagenetr/s1_E3_B1024.json"
+      },
+      {
+        "training_seed": 1994,
+        "validation_split": 0,
+        "delta_final_pp": 3.66361141204834,
+        "positive_source": "results/route3/imagenetr/seed1994_A_s0_B1024.json",
+        "baseline_source": "results/route3/imagenetr/seed1994_E3_s0_B1024.json"
+      },
+      {
+        "training_seed": 1994,
+        "validation_split": 1,
+        "delta_final_pp": 4.079931974411011,
+        "positive_source": "results/route3/imagenetr/seed1994_A_s1_B1024.json",
+        "baseline_source": "results/route3/imagenetr/seed1994_E3_s1_B1024.json"
+      },
+      {
+        "training_seed": 1995,
+        "validation_split": 0,
+        "delta_final_pp": 4.121565818786621,
+        "positive_source": "results/route3/imagenetr/seed1995_A_s0_B1024.json",
+        "baseline_source": "results/route3/imagenetr/seed1995_E3_s0_B1024.json"
+      },
+      {
+        "training_seed": 1995,
+        "validation_split": 1,
+        "delta_final_pp": 3.9550364017486572,
+        "positive_source": "results/route3/imagenetr/seed1995_A_s1_B1024.json",
+        "baseline_source": "results/route3/imagenetr/seed1995_E3_s1_B1024.json"
+      }
+    ]
+  },
+  {
+    "module": "low_bit_high_rank_minus_fp16",
+    "dataset": "imagenetr",
+    "budget_bytes": 2048,
+    "split": "validation",
+    "mean_delta_pp": 2.0815988381703696,
+    "positive_count": 6,
+    "count": 6,
+    "cells": [
+      {
+        "training_seed": 1993,
+        "validation_split": 0,
+        "delta_final_pp": 1.9567012786865234,
+        "positive_source": "results/route/imagenetr/A_ufill_B2048.json",
+        "baseline_source": "results/route/imagenetr/E3_pca16_B2048.json"
+      },
+      {
+        "training_seed": 1993,
+        "validation_split": 1,
+        "delta_final_pp": 2.1232306957244873,
+        "positive_source": "results/route2/imagenetr/s1_A_B2048.json",
+        "baseline_source": "results/route2/imagenetr/s1_E3_B2048.json"
+      },
+      {
+        "training_seed": 1994,
+        "validation_split": 0,
+        "delta_final_pp": 2.289760112762451,
+        "positive_source": "results/route3/imagenetr/seed1994_A_s0_B2048.json",
+        "baseline_source": "results/route3/imagenetr/seed1994_E3_s0_B2048.json"
+      },
+      {
+        "training_seed": 1994,
+        "validation_split": 1,
+        "delta_final_pp": 2.1232306957244873,
+        "positive_source": "results/route3/imagenetr/seed1994_A_s1_B2048.json",
+        "baseline_source": "results/route3/imagenetr/seed1994_E3_s1_B2048.json"
+      },
+      {
+        "training_seed": 1995,
+        "validation_split": 0,
+        "delta_final_pp": 1.9983351230621338,
+        "positive_source": "results/route3/imagenetr/seed1995_A_s0_B2048.json",
+        "baseline_source": "results/route3/imagenetr/seed1995_E3_s0_B2048.json"
+      },
+      {
+        "training_seed": 1995,
+        "validation_split": 1,
+        "delta_final_pp": 1.9983351230621338,
+        "positive_source": "results/route3/imagenetr/seed1995_A_s1_B2048.json",
+        "baseline_source": "results/route3/imagenetr/seed1995_E3_s1_B2048.json"
+      }
+    ]
+  },
+  {
+    "module": "low_bit_high_rank_minus_fp16",
+    "dataset": "imagenetr",
+    "budget_bytes": 4096,
+    "split": "validation",
+    "mean_delta_pp": 0.8187621831893921,
+    "positive_count": 6,
+    "count": 6,
+    "cells": [
+      {
+        "training_seed": 1993,
+        "validation_split": 0,
+        "delta_final_pp": 0.915902853012085,
+        "positive_source": "results/route/imagenetr/A_ufill_B4096.json",
+        "baseline_source": "results/route/imagenetr/E3_pca16_B4096.json"
+      },
+      {
+        "training_seed": 1993,
+        "validation_split": 1,
+        "delta_final_pp": 1.1240661144256592,
+        "positive_source": "results/route2/imagenetr/s1_A_B4096.json",
+        "baseline_source": "results/route2/imagenetr/s1_E3_B4096.json"
+      },
+      {
+        "training_seed": 1994,
+        "validation_split": 0,
+        "delta_final_pp": 1.0407984256744385,
+        "positive_source": "results/route3/imagenetr/seed1994_A_s0_B4096.json",
+        "baseline_source": "results/route3/imagenetr/seed1994_E3_s0_B4096.json"
+      },
+      {
+        "training_seed": 1994,
+        "validation_split": 1,
+        "delta_final_pp": 0.8326411247253418,
+        "positive_source": "results/route3/imagenetr/seed1994_A_s1_B4096.json",
+        "baseline_source": "results/route3/imagenetr/seed1994_E3_s1_B4096.json"
+      },
+      {
+        "training_seed": 1995,
+        "validation_split": 0,
+        "delta_final_pp": 0.6661117076873779,
+        "positive_source": "results/route3/imagenetr/seed1995_A_s0_B4096.json",
+        "baseline_source": "results/route3/imagenetr/seed1995_E3_s0_B4096.json"
+      },
+      {
+        "training_seed": 1995,
+        "validation_split": 1,
+        "delta_final_pp": 0.3330528736114502,
+        "positive_source": "results/route3/imagenetr/seed1995_A_s1_B4096.json",
+        "baseline_source": "results/route3/imagenetr/seed1995_E3_s1_B4096.json"
+      }
+    ]
+  },
+  {
+    "module": "low_bit_high_rank_minus_fp16",
+    "dataset": "imagenetr",
+    "budget_bytes": 8192,
+    "split": "validation",
+    "mean_delta_pp": 0.8950879176457723,
+    "positive_count": 6,
+    "count": 6,
+    "cells": [
+      {
+        "training_seed": 1993,
+        "validation_split": 0,
+        "delta_final_pp": 0.6661117076873779,
+        "positive_source": "results/route/imagenetr/A_ufill_B8192.json",
+        "baseline_source": "results/route/imagenetr/E3_pca16_B8192.json"
+      },
+      {
+        "training_seed": 1993,
+        "validation_split": 1,
+        "delta_final_pp": 0.8742690086364746,
+        "positive_source": "results/route2/imagenetr/s1_A_B8192.json",
+        "baseline_source": "results/route2/imagenetr/s1_E3_B8192.json"
+      },
+      {
+        "training_seed": 1994,
+        "validation_split": 0,
+        "delta_final_pp": 0.8326411247253418,
+        "positive_source": "results/route3/imagenetr/seed1994_A_s0_B8192.json",
+        "baseline_source": "results/route3/imagenetr/seed1994_E3_s0_B8192.json"
+      },
+      {
+        "training_seed": 1994,
+        "validation_split": 1,
+        "delta_final_pp": 0.6661117076873779,
+        "positive_source": "results/route3/imagenetr/seed1994_A_s1_B8192.json",
+        "baseline_source": "results/route3/imagenetr/seed1994_E3_s1_B8192.json"
+      },
+      {
+        "training_seed": 1995,
+        "validation_split": 0,
+        "delta_final_pp": 1.2489616870880127,
+        "positive_source": "results/route3/imagenetr/seed1995_A_s0_B8192.json",
+        "baseline_source": "results/route3/imagenetr/seed1995_E3_s0_B8192.json"
+      },
+      {
+        "training_seed": 1995,
+        "validation_split": 1,
+        "delta_final_pp": 1.0824322700500488,
+        "positive_source": "results/route3/imagenetr/seed1995_A_s1_B8192.json",
+        "baseline_source": "results/route3/imagenetr/seed1995_E3_s1_B8192.json"
+      }
+    ]
+  },
+  {
+    "module": "shared_residual_minus_isotropic",
+    "dataset": "cifar224",
+    "budget_bytes": 1024,
+    "split": "validation",
+    "mean_delta_pp": 0.3566672404607137,
+    "positive_count": 6,
+    "count": 6,
+    "cells": [
+      {
+        "training_seed": 1993,
+        "validation_split": 0,
+        "delta_final_pp": 0.37999749183654785,
+        "positive_source": "results/route3/cifar224/shres_k16_s0_B1024.json",
+        "baseline_source": "results/route/cifar224/A_ufill_B1024.json"
+      },
+      {
+        "training_seed": 1993,
+        "validation_split": 1,
+        "delta_final_pp": 0.10000467300415039,
+        "positive_source": "results/route3/cifar224/shres_k16_s1_B1024.json",
+        "baseline_source": "results/route2/cifar224/s1_A_B1024.json"
+      },
+      {
+        "training_seed": 1994,
+        "validation_split": 0,
+        "delta_final_pp": 0.7399976253509521,
+        "positive_source": "results/route3/cifar224/seed1994_shres16_s0_B1024.json",
+        "baseline_source": "results/route3/cifar224/seed1994_A_s0_B1024.json"
+      },
+      {
+        "training_seed": 1994,
+        "validation_split": 1,
+        "delta_final_pp": 0.2200007438659668,
+        "positive_source": "results/route3/cifar224/seed1994_shres16_s1_B1024.json",
+        "baseline_source": "results/route3/cifar224/seed1994_A_s1_B1024.json"
+      },
+      {
+        "training_seed": 1995,
+        "validation_split": 0,
+        "delta_final_pp": 0.5200028419494629,
+        "positive_source": "results/route3/cifar224/seed1995_shres16_s0_B1024.json",
+        "baseline_source": "results/route3/cifar224/seed1995_A_s0_B1024.json"
+      },
+      {
+        "training_seed": 1995,
+        "validation_split": 1,
+        "delta_final_pp": 0.18000006675720215,
+        "positive_source": "results/route3/cifar224/seed1995_shres16_s1_B1024.json",
+        "baseline_source": "results/route3/cifar224/seed1995_A_s1_B1024.json"
+      }
+    ]
+  },
+  {
+    "module": "shared_residual_minus_isotropic",
+    "dataset": "cifar224",
+    "budget_bytes": 2048,
+    "split": "validation",
+    "mean_delta_pp": -0.05000034968058268,
+    "positive_count": 3,
+    "count": 6,
+    "cells": [
+      {
+        "training_seed": 1993,
+        "validation_split": 0,
+        "delta_final_pp": -0.3600001335144043,
+        "positive_source": "results/route3/cifar224/shres_k16_s0_B2048.json",
+        "baseline_source": "results/route/cifar224/A_ufill_B2048.json"
+      },
+      {
+        "training_seed": 1993,
+        "validation_split": 1,
+        "delta_final_pp": 0.1399993896484375,
+        "positive_source": "results/route3/cifar224/shres_k16_s1_B2048.json",
+        "baseline_source": "results/route2/cifar224/s1_A_B2048.json"
+      },
+      {
+        "training_seed": 1994,
+        "validation_split": 0,
+        "delta_final_pp": -0.2400040626525879,
+        "positive_source": "results/route3/cifar224/seed1994_shres16_s0_B2048.json",
+        "baseline_source": "results/route3/cifar224/seed1994_A_s0_B2048.json"
+      },
+      {
+        "training_seed": 1994,
+        "validation_split": 1,
+        "delta_final_pp": 0.18000006675720215,
+        "positive_source": "results/route3/cifar224/seed1994_shres16_s1_B2048.json",
+        "baseline_source": "results/route3/cifar224/seed1994_A_s1_B2048.json"
+      },
+      {
+        "training_seed": 1995,
+        "validation_split": 0,
+        "delta_final_pp": -0.0599980354309082,
+        "positive_source": "results/route3/cifar224/seed1995_shres16_s0_B2048.json",
+        "baseline_source": "results/route3/cifar224/seed1995_A_s0_B2048.json"
+      },
+      {
+        "training_seed": 1995,
+        "validation_split": 1,
+        "delta_final_pp": 0.04000067710876465,
+        "positive_source": "results/route3/cifar224/seed1995_shres16_s1_B2048.json",
+        "baseline_source": "results/route3/cifar224/seed1995_A_s1_B2048.json"
+      }
+    ]
+  },
+  {
+    "module": "shared_residual_minus_isotropic",
+    "dataset": "imagenetr",
+    "budget_bytes": 1024,
+    "split": "validation",
+    "mean_delta_pp": 1.0893712441126506,
+    "positive_count": 6,
+    "count": 6,
+    "cells": [
+      {
+        "training_seed": 1993,
+        "validation_split": 0,
+        "delta_final_pp": 1.2073278427124023,
+        "positive_source": "results/route3/imagenetr/shres_k16_s0_B1024.json",
+        "baseline_source": "results/route/imagenetr/A_ufill_B1024.json"
+      },
+      {
+        "training_seed": 1993,
+        "validation_split": 1,
+        "delta_final_pp": 1.2489616870880127,
+        "positive_source": "results/route3/imagenetr/shres_k16_s1_B1024.json",
+        "baseline_source": "results/route2/imagenetr/s1_A_B1024.json"
+      },
+      {
+        "training_seed": 1994,
+        "validation_split": 0,
+        "delta_final_pp": 0.9991705417633057,
+        "positive_source": "results/route3/imagenetr/seed1994_shres16_s0_B1024.json",
+        "baseline_source": "results/route3/imagenetr/seed1994_A_s0_B1024.json"
+      },
+      {
+        "training_seed": 1994,
+        "validation_split": 1,
+        "delta_final_pp": 0.7910072803497314,
+        "positive_source": "results/route3/imagenetr/seed1994_shres16_s1_B1024.json",
+        "baseline_source": "results/route3/imagenetr/seed1994_A_s1_B1024.json"
+      },
+      {
+        "training_seed": 1995,
+        "validation_split": 0,
+        "delta_final_pp": 1.1240661144256592,
+        "positive_source": "results/route3/imagenetr/seed1995_shres16_s0_B1024.json",
+        "baseline_source": "results/route3/imagenetr/seed1995_A_s0_B1024.json"
+      },
+      {
+        "training_seed": 1995,
+        "validation_split": 1,
+        "delta_final_pp": 1.165693998336792,
+        "positive_source": "results/route3/imagenetr/seed1995_shres16_s1_B1024.json",
+        "baseline_source": "results/route3/imagenetr/seed1995_A_s1_B1024.json"
+      }
+    ]
+  },
+  {
+    "module": "shared_residual_minus_isotropic",
+    "dataset": "imagenetr",
+    "budget_bytes": 2048,
+    "split": "validation",
+    "mean_delta_pp": 0.5412161350250244,
+    "positive_count": 6,
+    "count": 6,
+    "cells": [
+      {
+        "training_seed": 1993,
+        "validation_split": 0,
+        "delta_final_pp": 0.4995882511138916,
+        "positive_source": "results/route3/imagenetr/shres_k16_s0_B2048.json",
+        "baseline_source": "results/route/imagenetr/A_ufill_B2048.json"
+      },
+      {
+        "training_seed": 1993,
+        "validation_split": 1,
+        "delta_final_pp": 0.6244778633117676,
+        "positive_source": "results/route3/imagenetr/shres_k16_s1_B2048.json",
+        "baseline_source": "results/route2/imagenetr/s1_A_B2048.json"
+      },
+      {
+        "training_seed": 1994,
+        "validation_split": 0,
+        "delta_final_pp": 0.16652941703796387,
+        "positive_source": "results/route3/imagenetr/seed1994_shres16_s0_B2048.json",
+        "baseline_source": "results/route3/imagenetr/seed1994_A_s0_B2048.json"
+      },
+      {
+        "training_seed": 1994,
+        "validation_split": 1,
+        "delta_final_pp": 0.7910072803497314,
+        "positive_source": "results/route3/imagenetr/seed1994_shres16_s1_B2048.json",
+        "baseline_source": "results/route3/imagenetr/seed1994_A_s1_B2048.json"
+      },
+      {
+        "training_seed": 1995,
+        "validation_split": 0,
+        "delta_final_pp": 0.29141902923583984,
+        "positive_source": "results/route3/imagenetr/seed1995_shres16_s0_B2048.json",
+        "baseline_source": "results/route3/imagenetr/seed1995_A_s0_B2048.json"
+      },
+      {
+        "training_seed": 1995,
+        "validation_split": 1,
+        "delta_final_pp": 0.8742749691009521,
+        "positive_source": "results/route3/imagenetr/seed1995_shres16_s1_B2048.json",
+        "baseline_source": "results/route3/imagenetr/seed1995_A_s1_B2048.json"
+      }
+    ]
+  }
+]

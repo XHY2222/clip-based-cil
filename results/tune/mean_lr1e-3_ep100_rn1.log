@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/user/xiaohuiyu/clip-based-cil/code/cil_frozen.py", line 121, in <module>
+    store[c] = compress_lowrank(mus[c], covs[c], None, None, 0, 8, a.b_mu, True)
+  File "/user/xiaohuiyu/clip-based-cil/code/drd.py", line 133, in compress_lowrank
+    Lr = quant_sym(L[:, :r], b, dim=0) if r > 0 else L[:, :0]
+TypeError: 'NoneType' object is not subscriptable

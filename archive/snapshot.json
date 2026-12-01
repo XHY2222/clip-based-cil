@@ -1,0 +1,35 @@
+{
+  "snapshot_date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "source_host": "devspace-xiaohuiyu-autosft-7-1343443",
+  "source_path": "/user/xiaohuiyu/clip-based-cil",
+  "github_repository": "XHY2222/clip-based-cil",
+  "private": true,
+  "upstream_C3Box_commit": "a5be68ceeac2a9fc3e3bcab3f1a506342126c66c",
+  "original_files": 33357,
+  "original_bytes": 7003351487,
+  "disposition": {
+    "excluded_dataset_user_request": {
+      "files": 30038,
+      "bytes": 4644468424
+    },
+    "excluded_large_model_weight": {
+      "files": 2,
+      "bytes": 1197240501
+    },
+    "git": {
+      "files": 3259,
+      "bytes": 750650840
+    },
+    "release_features": {
+      "files": 4,
+      "bytes": 371329045
+    },
+    "release_snapshot_metadata": {
+      "files": 54,
+      "bytes": 39662677
+    }
+  },
+  "dataset_policy": "Datasets excluded at user request; only aggregate file count and bytes recorded, no dataset files or per-image inventory uploaded.",
+  "weight_policy": "Exclude exactly the two large pretrained .bin files listed in source_inventory.jsonl."
+}

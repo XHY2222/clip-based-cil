@@ -1,0 +1,114 @@
+{
+ "cifar224|1024": {
+  "val_run": "val9_cifar224_deep_fix_txtraw",
+  "flags": "--comp whiten --shared_rank 32 --deep 1 --n_prompt 10 --prompt_epochs 5 --lr_p 1e-2 --txt_raw 1",
+  "key": "B1024_a0.05_Tv0.45_Tt0.32_g0.7",
+  "val_final": 82.71999955177307,
+  "val_avg": 88.75623106956482,
+  "val_bytes": 1249.92
+ },
+ "cifar224|2048": {
+  "val_run": "val9_cifar224_deep_fix_txtraw",
+  "flags": "--comp whiten --shared_rank 32 --deep 1 --n_prompt 10 --prompt_epochs 5 --lr_p 1e-2 --txt_raw 1",
+  "key": "B2048_a0.1_Tv0.64_Tt0.32_g0.5",
+  "val_final": 83.93999934196472,
+  "val_avg": 89.62897658348083,
+  "val_bytes": 2214.8
+ },
+ "cifar224|4096": {
+  "val_run": "val9_cifar224_deep_fix_txtraw",
+  "flags": "--comp whiten --shared_rank 32 --deep 1 --n_prompt 10 --prompt_epochs 5 --lr_p 1e-2 --txt_raw 1",
+  "key": "B4096_a0.1_Tv0.3_Tt0.32_g0.6",
+  "val_final": 84.34000015258789,
+  "val_avg": 90.08948564529419,
+  "val_bytes": 4255.68
+ },
+ "cifar224|8192": {
+  "val_run": "val9_cifar224_deep_fix_txtraw",
+  "flags": "--comp whiten --shared_rank 32 --deep 1 --n_prompt 10 --prompt_epochs 5 --lr_p 1e-2 --txt_raw 1",
+  "key": "B8192_a0.25_Tv1.0_Tt0.32_g0.4",
+  "val_final": 84.9399983882904,
+  "val_avg": 90.19814431667328,
+  "val_bytes": 8397.92
+ },
+ "cifar224|16384": {
+  "val_run": "val9_cifar224_deep_fix_txtraw",
+  "flags": "--comp whiten --shared_rank 32 --deep 1 --n_prompt 10 --prompt_epochs 5 --lr_p 1e-2 --txt_raw 1",
+  "key": "B16384_a0.25_Tv1.5_Tt0.32_g0.3",
+  "val_final": 85.07999777793884,
+  "val_avg": 90.39905667304993,
+  "val_bytes": 16666.92
+ },
+ "cifar224|32768": {
+  "val_run": "val9_cifar224_deep_fix_txtraw",
+  "flags": "--comp whiten --shared_rank 32 --deep 1 --n_prompt 10 --prompt_epochs 5 --lr_p 1e-2 --txt_raw 1",
+  "key": "B32768_a0.25_Tv0.64_Tt0.5_g0.5",
+  "val_final": 85.37999987602234,
+  "val_avg": 90.58752536773682,
+  "val_bytes": 33068.4
+ },
+ "cifar224|full": {
+  "val_run": "val9_cifar224_deep_fix_txtraw",
+  "flags": "--comp whiten --shared_rank 32 --deep 1 --n_prompt 10 --prompt_epochs 5 --lr_p 1e-2 --txt_raw 1",
+  "key": "Bfull_a0.25_Tv0.45_Tt0.25_g0.3",
+  "val_final": 85.35999655723572,
+  "val_avg": 90.69082617759705,
+  "val_bytes": 527697.92
+ },
+ "imagenetr|1024": {
+  "val_run": "val9_imagenetr_shal_sr32_txtraw",
+  "flags": "--comp lowrank --tw 1 --prompt_epochs 3 --lr_p 1e-2 --shared_rank 32 --txt_raw 1",
+  "key": "B1024_a0.25_Tv0.64_Tt0.25_g0.7",
+  "val_final": 84.84596014022827,
+  "val_avg": 88.69118392467499,
+  "val_bytes": 1076.96
+ },
+ "imagenetr|2048": {
+  "val_run": "val9_imagenetr_shal_sr32_txtraw",
+  "flags": "--comp lowrank --tw 1 --prompt_epochs 3 --lr_p 1e-2 --shared_rank 32 --txt_raw 1",
+  "key": "B2048_a0.1_Tv0.64_Tt0.32_g0.7",
+  "val_final": 85.34554243087769,
+  "val_avg": 89.18065905570984,
+  "val_bytes": 2046.96
+ },
+ "imagenetr|4096": {
+  "val_run": "val9_imagenetr_shal_sr32_txtraw",
+  "flags": "--comp lowrank --tw 1 --prompt_epochs 3 --lr_p 1e-2 --shared_rank 32 --txt_raw 1",
+  "key": "B4096_a0.25_Tv0.64_Tt0.32_g0.7",
+  "val_final": 85.1790189743042,
+  "val_avg": 88.98878276348114,
+  "val_bytes": 4180.96
+ },
+ "imagenetr|8192": {
+  "val_run": "val9_imagenetr_shal_sr32_txtraw",
+  "flags": "--comp lowrank --tw 1 --prompt_epochs 3 --lr_p 1e-2 --shared_rank 32 --txt_raw 1",
+  "key": "B8192_a0.1_Tv1.5_Tt0.5_g0.7",
+  "val_final": 85.34554243087769,
+  "val_avg": 88.92159879207611,
+  "val_bytes": 8239.84
+ },
+ "imagenetr|16384": {
+  "val_run": "val9_imagenetr_shal_sr32_txtraw",
+  "flags": "--comp lowrank --tw 1 --prompt_epochs 3 --lr_p 1e-2 --shared_rank 32 --txt_raw 1",
+  "key": "B16384_a0.1_Tv0.64_Tt0.25_g0.7",
+  "val_final": 85.4288101196289,
+  "val_avg": 89.07997965812683,
+  "val_bytes": 16432.88
+ },
+ "imagenetr|32768": {
+  "val_run": "val9_imagenetr_shal_sr32_txtraw",
+  "flags": "--comp lowrank --tw 1 --prompt_epochs 3 --lr_p 1e-2 --shared_rank 32 --txt_raw 1",
+  "key": "B32768_a0.1_Tv0.3_Tt0.25_g0.7",
+  "val_final": 85.3871762752533,
+  "val_avg": 89.04392123222351,
+  "val_bytes": 32667.32
+ },
+ "imagenetr|full": {
+  "val_run": "val9_imagenetr_shal_sr32_txtraw",
+  "flags": "--comp lowrank --tw 1 --prompt_epochs 3 --lr_p 1e-2 --shared_rank 32 --txt_raw 1",
+  "key": "Bfull_a0.1_Tv0.45_Tt0.25_g0.7",
+  "val_final": 85.59533357620239,
+  "val_avg": 89.12717401981354,
+  "val_bytes": 527528.96
+ }
+}

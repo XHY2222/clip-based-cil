@@ -1,0 +1,10 @@
+8 jobs, 6 slots
+done rc=0 results/ours_unified/cifar224_Pn8e3_best.json
+done rc=0 results/ours_unified/cifar224_Pn5e2_best.json
+done rc=0 results/ours_unified/cifar224_Pn5e3lr5e-3_best.json
+done rc=0 results/ours_unified/cifar224_Pn3e3_best.json
+done rc=0 results/ours_unified/imagenetr_Pn5e2_best.json
+done rc=0 results/ours_unified/imagenetr_Pn5e3lr5e-3_best.json
+done rc=0 results/ours_unified/imagenetr_Pn3e3_best.json
+done rc=0 results/ours_unified/imagenetr_Pn8e3_best.json
+ALL DONE

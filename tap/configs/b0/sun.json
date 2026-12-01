@@ -1,0 +1,34 @@
+{
+  "dataset": "sun",
+  "protocol": "b0",
+  "class_order_seed": 1993,
+  "torch_seed": 1,
+  "increments": [
+    30,
+    30,
+    30,
+    30,
+    30,
+    30,
+    30,
+    30,
+    30,
+    30
+  ],
+  "total_class_num": 300,
+  "templates": [
+    "a photo of a {}.",
+    "a photo of the {}."
+  ],
+  "batch_size": 128,
+  "covariance_reg": 0.0002,
+  "gda_qda_shrinkage": 0.25,
+  "clip_poe_gamma": 0.6,
+  "clip_poe_gda_temperature": 0.64,
+  "clip_poe_text_temperature": 0.4,
+  "clip_poe_logit_scale": 100.0,
+  "template_weight_strength": 1.0,
+  "template_weight_epochs": 2,
+  "template_weight_lr": 0.05,
+  "template_weight_entropy": 0.0
+}

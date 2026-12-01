@@ -1,0 +1,12 @@
+10 jobs, 6 slots
+done rc=0 results/ours_unified/cifar224_deep5_pca_bmu4.json
+done rc=0 results/ours_unified/cifar224_deep5e5_pca.json
+done rc=0 results/ours_unified/cifar224_deep5_wh_bmu6.json
+done rc=0 results/ours_unified/cifar224_deep5_pca_bmu6.json
+done rc=0 results/ours_unified/cifar224_deep5_wh_bmu4.json
+done rc=0 results/ours_unified/imagenetr_deep5_pca_bmu4.json
+done rc=0 results/ours_unified/imagenetr_deep5_pca_bmu6.json
+done rc=0 results/ours_unified/imagenetr_deep5e5_pca.json
+done rc=0 results/ours_unified/imagenetr_deep5_wh_bmu6.json
+done rc=0 results/ours_unified/imagenetr_deep5_wh_bmu4.json
+ALL DONE

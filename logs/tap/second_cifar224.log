@@ -1,0 +1,7 @@
+Task 1/6 classes=50 top1=89.54 (118s)
+Task 2/6 classes=60 top1=88.28 (151s)
+Task 3/6 classes=70 top1=87.91 (184s)
+Task 4/6 classes=80 top1=86.14 (217s)
+Task 5/6 classes=90 top1=85.07 (252s)
+Task 6/6 classes=100 top1=84.22 (287s)
+Complete: average=86.860 final=84.22

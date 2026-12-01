@@ -1,0 +1,3 @@
+results/ours_tap/val7_cifar224_whiten_sr32.json --dataset cifar224 --val 1 --prompt_epochs 3 --lr_p 1e-2 --comp whiten --shared_rank 32 --budgets 1024,2048,4096,8192,16384
+results/ours_tap/val7_cifar224_whiten_sr64.json --dataset cifar224 --val 1 --prompt_epochs 3 --lr_p 1e-2 --comp whiten --shared_rank 64 --budgets 1024,2048,4096,8192,16384
+results/ours_tap/val7_cifar224_whiten_sr128_b1k.json --dataset cifar224 --val 1 --prompt_epochs 3 --lr_p 1e-2 --comp whiten --budgets 1024,1536

@@ -1,0 +1,19 @@
+/usr/local/lib/python3.12/dist-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.0.7) or chardet (6.0.0.post1)/charset_normalizer (3.4.2) doesn't match a supported version!
+  warnings.warn(
+[33m⚠️  Warning: 'huggingface-cli download' is deprecated. Use 'hf download' instead.[0m
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Downloading 'merges.txt' to 'models/clip-vit-base-patch16/.cache/huggingface/download/PtHk0z_I45atnj23IIRhTExwT3w=.76e821f1b6f0a9709293c3b6b51ed90980b3166b.incomplete'
+Downloading 'preprocessor_config.json' to 'models/clip-vit-base-patch16/.cache/huggingface/download/PYH5dHjks7Ei0Yd3X0Z8xIwsCNQ=.5a12a1eb250987a4eee0e3e7d7338c4b22724be1.incomplete'
+Downloading 'special_tokens_map.json' to 'models/clip-vit-base-patch16/.cache/huggingface/download/ahkChHUJFxEmOdq5GDFEmerRzCY=.9bfb42aa97dcd61e89f279ccaee988bccb4fabae.incomplete'
+Downloading 'tokenizer.json' to 'models/clip-vit-base-patch16/.cache/huggingface/download/HgM_lKo9sdSCfRtVg7MMFS7EKqo=.580c79c6862f31d1f9bd08dd1a415ba0d0502cd9.incomplete'
+Download complete. Moving file to models/clip-vit-base-patch16/preprocessor_config.json
+Download complete. Moving file to models/clip-vit-base-patch16/special_tokens_map.json
+Downloading 'vocab.json' to 'models/clip-vit-base-patch16/.cache/huggingface/download/j3m-Hy6QvBddw8RXA1uSWl1AJ0c=.4297ea6a8d2bae1fea8f48b45e257814dcb11f69.incomplete'
+Downloading 'tokenizer_config.json' to 'models/clip-vit-base-patch16/.cache/huggingface/download/vzaExXFZNBay89bvlQv-ZcI6BTg=.a104224724ffb0721da7bee21ab59081b10fccef.incomplete'
+Download complete. Moving file to models/clip-vit-base-patch16/merges.txt
+Download complete. Moving file to models/clip-vit-base-patch16/tokenizer_config.json
+Downloading 'config.json' to 'models/clip-vit-base-patch16/.cache/huggingface/download/8_PA_wEVGiVa2goH2H4KQOQpvVY=.9f7102db4ae77c02982bfec1c16a63039fbc78db.incomplete'
+Download complete. Moving file to models/clip-vit-base-patch16/config.json
+Fetching 7 files:  14%|█▍        | 1/7 [00:02<00:17,  2.88s/it]Download complete. Moving file to models/clip-vit-base-patch16/vocab.json
+Download complete. Moving file to models/clip-vit-base-patch16/tokenizer.json
+Fetching 7 files:  71%|███████▏  | 5/7 [00:03<00:01,  1.92it/s]Fetching 7 files: 100%|██████████| 7/7 [00:03<00:00,  2.12it/s]
+/user/xiaohuiyu/clip-based-cil/models/clip-vit-base-patch16

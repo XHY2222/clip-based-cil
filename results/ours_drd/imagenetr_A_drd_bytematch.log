@@ -1,0 +1,13 @@
+[t0] seen=20 text=94.63 best(1946)=B1946_a0.25_Tv1.5_Tt0.25_g0.7:97.39 (48s)
+[t1] seen=40 text=89.78 best(1946)=B1946_a0.1_Tv0.64_Tt0.32_g0.7:93.41 (65s)
+[t2] seen=60 text=87.55 best(1946)=B1946_a0.1_Tv1.5_Tt0.25_g0.7:92.16 (80s)
+[t3] seen=80 text=84.99 best(1946)=B1946_a0.1_Tv0.64_Tt0.25_g0.7:89.87 (95s)
+[t4] seen=100 text=82.58 best(1946)=B1946_a0.1_Tv0.64_Tt0.25_g0.7:87.81 (114s)
+[t5] seen=120 text=81.59 best(1946)=B1946_a0.05_Tv1.5_Tt0.5_g0.7:86.97 (139s)
+[t6] seen=140 text=80.35 best(1946)=B1946_a0.1_Tv1.0_Tt0.4_g0.7:86.19 (155s)
+[t7] seen=160 text=79.02 best(1946)=B1946_a0.1_Tv1.5_Tt0.4_g0.6:85.72 (175s)
+[t8] seen=180 text=78.10 best(1946)=B1946_a0.5_Tv1.5_Tt0.4_g0.7:84.89 (195s)
+[t9] seen=200 text=77.50 best(1946)=B1946_a0.5_Tv1.0_Tt0.32_g0.7:84.45 (217s)
+B=973 (1145 B/cls) best-by-avg B973_a0.25_Tv1.5_Tt0.4_g0.7: final=83.82 avg=88.45
+B=1362 (1536 B/cls) best-by-avg B1362_a0.25_Tv1.5_Tt0.32_g0.6: final=84.40 avg=88.64
+B=1946 (2118 B/cls) best-by-avg B1946_a0.1_Tv1.0_Tt0.4_g0.7: final=84.30 avg=88.70

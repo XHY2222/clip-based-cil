@@ -1,0 +1,16 @@
+[t0] seen=10 text=97.20 best(full)=Bfull_a0.25_Tv0.3_Tt0.25_g0.2:99.00 (26s)
+[t1] seen=20 text=90.50 best(full)=Bfull_a0.25_Tv0.3_Tt0.25_g0.4:94.90 (34s)
+[t2] seen=30 text=87.73 best(full)=Bfull_a0.5_Tv0.3_Tt0.5_g0.2:93.13 (43s)
+[t3] seen=40 text=86.10 best(full)=Bfull_a0.5_Tv0.45_Tt0.25_g0.2:91.70 (53s)
+[t4] seen=50 text=82.96 best(full)=Bfull_a0.5_Tv0.3_Tt0.5_g0.6:90.36 (65s)
+[t5] seen=60 text=80.87 best(full)=Bfull_a0.5_Tv0.3_Tt0.25_g0.4:88.70 (80s)
+[t6] seen=70 text=79.83 best(full)=Bfull_a0.25_Tv0.3_Tt0.25_g0.3:88.20 (97s)
+[t7] seen=80 text=77.05 best(full)=Bfull_a0.25_Tv1.0_Tt0.25_g0.2:86.35 (116s)
+[t8] seen=90 text=74.07 best(full)=Bfull_a0.25_Tv0.45_Tt0.4_g0.3:85.18 (137s)
+[t9] seen=100 text=72.92 best(full)=Bfull_a0.5_Tv0.3_Tt0.5_g0.6:84.64 (160s)
+B=2048 (3199 B/cls) best-by-avg B2048_a0.1_Tv0.64_Tt0.32_g0.1: final=82.40 avg=88.81
+B=4096 (5333 B/cls) best-by-avg B4096_a0.1_Tv1.5_Tt0.5_g0.1: final=82.70 avg=89.04
+B=8192 (9373 B/cls) best-by-avg B8192_a0.25_Tv0.64_Tt0.5_g0.3: final=83.08 avg=89.17
+B=16384 (17579 B/cls) best-by-avg B16384_a0.25_Tv0.64_Tt0.25_g0.1: final=83.66 avg=89.75
+B=32768 (33833 B/cls) best-by-avg B32768_a0.25_Tv0.64_Tt0.5_g0.3: final=84.12 avg=90.01
+B=full (528681 B/cls) best-by-avg Bfull_a0.25_Tv0.3_Tt0.25_g0.3: final=84.54 avg=90.05

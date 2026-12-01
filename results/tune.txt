@@ -1,0 +1,26 @@
+results/tune/full_lr1e-3_ep30_rn0.json --dataset cifar100 --method full --lr 1e-3 --epochs 30 --renorm 0
+results/tune/full_lr1e-3_ep30_rn1.json --dataset cifar100 --method full --lr 1e-3 --epochs 30 --renorm 1
+results/tune/full_lr1e-3_ep100_rn0.json --dataset cifar100 --method full --lr 1e-3 --epochs 100 --renorm 0
+results/tune/full_lr1e-3_ep100_rn1.json --dataset cifar100 --method full --lr 1e-3 --epochs 100 --renorm 1
+results/tune/full_lr1e-2_ep30_rn0.json --dataset cifar100 --method full --lr 1e-2 --epochs 30 --renorm 0
+results/tune/full_lr1e-2_ep30_rn1.json --dataset cifar100 --method full --lr 1e-2 --epochs 30 --renorm 1
+results/tune/full_lr1e-2_ep100_rn0.json --dataset cifar100 --method full --lr 1e-2 --epochs 100 --renorm 0
+results/tune/full_lr1e-2_ep100_rn1.json --dataset cifar100 --method full --lr 1e-2 --epochs 100 --renorm 1
+results/tune/mean_lr1e-3_ep30_rn0.json --dataset cifar100 --method mean --lr 1e-3 --epochs 30 --renorm 0
+results/tune/mean_lr1e-3_ep30_rn1.json --dataset cifar100 --method mean --lr 1e-3 --epochs 30 --renorm 1
+results/tune/mean_lr1e-3_ep100_rn0.json --dataset cifar100 --method mean --lr 1e-3 --epochs 100 --renorm 0
+results/tune/mean_lr1e-3_ep100_rn1.json --dataset cifar100 --method mean --lr 1e-3 --epochs 100 --renorm 1
+results/tune/mean_lr1e-2_ep30_rn0.json --dataset cifar100 --method mean --lr 1e-2 --epochs 30 --renorm 0
+results/tune/mean_lr1e-2_ep30_rn1.json --dataset cifar100 --method mean --lr 1e-2 --epochs 30 --renorm 1
+results/tune/mean_lr1e-2_ep100_rn0.json --dataset cifar100 --method mean --lr 1e-2 --epochs 100 --renorm 0
+results/tune/mean_lr1e-2_ep100_rn1.json --dataset cifar100 --method mean --lr 1e-2 --epochs 100 --renorm 1
+results/tune/drd_lr1e-3_ep30_rn0.json --dataset cifar100 --method drd --budget 2048 --lr 1e-3 --epochs 30 --renorm 0
+results/tune/drd_lr1e-3_ep30_rn1.json --dataset cifar100 --method drd --budget 2048 --lr 1e-3 --epochs 30 --renorm 1
+results/tune/drd_lr1e-3_ep100_rn0.json --dataset cifar100 --method drd --budget 2048 --lr 1e-3 --epochs 100 --renorm 0
+results/tune/drd_lr1e-3_ep100_rn1.json --dataset cifar100 --method drd --budget 2048 --lr 1e-3 --epochs 100 --renorm 1
+results/tune/drd_lr1e-2_ep30_rn0.json --dataset cifar100 --method drd --budget 2048 --lr 1e-2 --epochs 30 --renorm 0
+results/tune/drd_lr1e-2_ep30_rn1.json --dataset cifar100 --method drd --budget 2048 --lr 1e-2 --epochs 30 --renorm 1
+results/tune/drd_lr1e-2_ep100_rn0.json --dataset cifar100 --method drd --budget 2048 --lr 1e-2 --epochs 100 --renorm 0
+results/tune/drd_lr1e-2_ep100_rn1.json --dataset cifar100 --method drd --budget 2048 --lr 1e-2 --epochs 100 --renorm 1
+results/tune/diag_lr1e-2_ep30.json --dataset cifar100 --method diag --lr 1e-2 --epochs 30
+results/tune/shared_lr1e-2_ep30.json --dataset cifar100 --method shared --lr 1e-2 --epochs 30

@@ -1,0 +1,118 @@
+{
+ "dataset": "imagenetr",
+ "protocol": "b0",
+ "config": {
+  "dataset": "imagenetr",
+  "protocol": "b0",
+  "class_order_seed": 1993,
+  "torch_seed": 1,
+  "increments": [
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20
+  ],
+  "total_class_num": 200,
+  "templates": [
+   "itap of a {}.",
+   "a bad photo of the {}.",
+   "a origami {}.",
+   "a photo of the large {}.",
+   "a {} in a video game.",
+   "art of the {}.",
+   "a photo of the small {}."
+  ],
+  "batch_size": 128,
+  "covariance_reg": 0.001,
+  "gda_qda_shrinkage": 0.1,
+  "clip_poe_gamma": 0.5,
+  "clip_poe_gda_temperature": 0.4,
+  "clip_poe_text_temperature": 0.32,
+  "clip_poe_logit_scale": 100.0,
+  "template_weight_strength": 1.0,
+  "template_weight_epochs": 1,
+  "template_weight_lr": 0.05,
+  "template_weight_entropy": 0.0033333333333333335
+ },
+ "stages": [
+  {
+   "task": 0,
+   "seen_classes": 20,
+   "top1": 96.07,
+   "correct": 269,
+   "total": 280
+  },
+  {
+   "task": 1,
+   "seen_classes": 40,
+   "top1": 91.96,
+   "correct": 492,
+   "total": 535
+  },
+  {
+   "task": 2,
+   "seen_classes": 60,
+   "top1": 90.4,
+   "correct": 697,
+   "total": 771
+  },
+  {
+   "task": 3,
+   "seen_classes": 80,
+   "top1": 88.51,
+   "correct": 886,
+   "total": 1001
+  },
+  {
+   "task": 4,
+   "seen_classes": 100,
+   "top1": 86.71,
+   "correct": 1057,
+   "total": 1219
+  },
+  {
+   "task": 5,
+   "seen_classes": 120,
+   "top1": 85.88,
+   "correct": 1277,
+   "total": 1487
+  },
+  {
+   "task": 6,
+   "seen_classes": 140,
+   "top1": 85.41,
+   "correct": 1452,
+   "total": 1700
+  },
+  {
+   "task": 7,
+   "seen_classes": 160,
+   "top1": 84.54,
+   "correct": 1673,
+   "total": 1979
+  },
+  {
+   "task": 8,
+   "seen_classes": 180,
+   "top1": 84.24,
+   "correct": 1833,
+   "total": 2176
+  },
+  {
+   "task": 9,
+   "seen_classes": 200,
+   "top1": 83.97,
+   "correct": 2017,
+   "total": 2402
+  }
+ ],
+ "complete": true,
+ "average_accuracy": 87.76899999999999,
+ "final_accuracy": 83.97
+}

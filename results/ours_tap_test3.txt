@@ -1,0 +1,2 @@
+results/ours_tap/test3_cifar224.json --dataset cifar224 --val 0 --comp whiten --shared_rank 32 --deep 1 --n_prompt 10 --prompt_epochs 5 --lr_p 1e-2 --txt_raw 1 --budgets 1024,2048,4096,8192,16384,32768,full
+results/ours_tap/test3_imagenetr.json --dataset imagenetr --val 0 --comp lowrank --tw 1 --prompt_epochs 3 --lr_p 1e-2 --shared_rank 32 --txt_raw 1 --budgets 1024,2048,4096,8192,16384,32768,full

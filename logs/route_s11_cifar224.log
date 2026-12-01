@@ -1,0 +1,26 @@
+24 jobs, 6 slots
+done rc=0 results/route3/cifar224/seed1994_E3_s0_B2048.json
+done rc=0 results/route3/cifar224/seed1994_E3_s0_B1024.json
+done rc=0 results/route3/cifar224/seed1994_E3_s0_B4096.json
+done rc=0 results/route3/cifar224/seed1994_E3_s0_B8192.json
+done rc=0 results/route3/cifar224/seed1994_A_s0_B4096.json
+done rc=0 results/route3/cifar224/seed1994_A_s0_B8192.json
+done rc=0 results/route3/cifar224/seed1994_E3_s1_B1024.json
+done rc=0 results/route3/cifar224/seed1994_E3_s1_B2048.json
+done rc=0 results/route3/cifar224/seed1994_E3_s1_B4096.json
+done rc=0 results/route3/cifar224/seed1994_E3_s1_B8192.json
+done rc=0 results/route3/cifar224/seed1994_A_s1_B4096.json
+done rc=0 results/route3/cifar224/seed1994_A_s1_B8192.json
+done rc=0 results/route3/cifar224/seed1995_E3_s0_B1024.json
+done rc=0 results/route3/cifar224/seed1995_E3_s0_B2048.json
+done rc=0 results/route3/cifar224/seed1995_E3_s0_B4096.json
+done rc=0 results/route3/cifar224/seed1995_E3_s0_B8192.json
+done rc=0 results/route3/cifar224/seed1995_A_s0_B4096.json
+done rc=0 results/route3/cifar224/seed1995_A_s0_B8192.json
+done rc=0 results/route3/cifar224/seed1995_E3_s1_B1024.json
+done rc=0 results/route3/cifar224/seed1995_E3_s1_B2048.json
+done rc=0 results/route3/cifar224/seed1995_E3_s1_B4096.json
+done rc=0 results/route3/cifar224/seed1995_E3_s1_B8192.json
+done rc=0 results/route3/cifar224/seed1995_A_s1_B4096.json
+done rc=0 results/route3/cifar224/seed1995_A_s1_B8192.json
+ALL DONE

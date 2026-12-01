@@ -1,0 +1,30 @@
+results/v2_imr/mean_base.json --dataset imagenet-r --method mean
+results/v2_imr/ufill_base_B1024.json --dataset imagenet-r --method ufill --budget 1024
+results/v2_imr/drd_base_B1024.json --dataset imagenet-r --method drd --budget 1024 --alpha 0
+results/v2_imr/ufill_base_B2048.json --dataset imagenet-r --method ufill --budget 2048
+results/v2_imr/drd_base_B2048.json --dataset imagenet-r --method drd --budget 2048 --alpha 0
+results/v2_imr/ufill_base_B4096.json --dataset imagenet-r --method ufill --budget 4096
+results/v2_imr/drd_base_B4096.json --dataset imagenet-r --method drd --budget 4096 --alpha 0
+results/v2_imr/ufill_base_B8192.json --dataset imagenet-r --method ufill --budget 8192
+results/v2_imr/drd_base_B8192.json --dataset imagenet-r --method drd --budget 8192 --alpha 0
+results/v2_imr/ufill_base_B16384.json --dataset imagenet-r --method ufill --budget 16384
+results/v2_imr/drd_base_B16384.json --dataset imagenet-r --method drd --budget 16384 --alpha 0
+results/v2_imr/full_rot.json --dataset imagenet-r --method full --rot 1
+results/v2_imr/shared_rot.json --dataset imagenet-r --method shared --rot 1
+results/v2_imr/diag_rot.json --dataset imagenet-r --method diag --rot 1
+results/v2_imr/ufill_rot_B2048_s1.json --dataset imagenet-r --method ufill --budget 2048 --rot 1 --seed 1
+results/v2_imr/drd_mo_B2048_s1.json --dataset imagenet-r --method drd --budget 2048 --mu_out 1 --seed 1
+results/v2_imr/ufill_mo_B2048_s1.json --dataset imagenet-r --method ufill --budget 2048 --mu_out 1 --seed 1
+results/v2_imr/ufill_base_B2048_s1.json --dataset imagenet-r --method ufill --budget 2048 --seed 1
+results/v2_imr/ufill_rot_B2048_s2.json --dataset imagenet-r --method ufill --budget 2048 --rot 1 --seed 2
+results/v2_imr/drd_mo_B2048_s2.json --dataset imagenet-r --method drd --budget 2048 --mu_out 1 --seed 2
+results/v2_imr/ufill_mo_B2048_s2.json --dataset imagenet-r --method ufill --budget 2048 --mu_out 1 --seed 2
+results/v2_imr/ufill_base_B2048_s2.json --dataset imagenet-r --method ufill --budget 2048 --seed 2
+results/v2_imr/ufill_rot_B4096_s1.json --dataset imagenet-r --method ufill --budget 4096 --rot 1 --seed 1
+results/v2_imr/drd_mo_B4096_s1.json --dataset imagenet-r --method drd --budget 4096 --mu_out 1 --seed 1
+results/v2_imr/ufill_mo_B4096_s1.json --dataset imagenet-r --method ufill --budget 4096 --mu_out 1 --seed 1
+results/v2_imr/ufill_base_B4096_s1.json --dataset imagenet-r --method ufill --budget 4096 --seed 1
+results/v2_imr/ufill_rot_B4096_s2.json --dataset imagenet-r --method ufill --budget 4096 --rot 1 --seed 2
+results/v2_imr/drd_mo_B4096_s2.json --dataset imagenet-r --method drd --budget 4096 --mu_out 1 --seed 2
+results/v2_imr/ufill_mo_B4096_s2.json --dataset imagenet-r --method ufill --budget 4096 --mu_out 1 --seed 2
+results/v2_imr/ufill_base_B4096_s2.json --dataset imagenet-r --method ufill --budget 4096 --seed 2

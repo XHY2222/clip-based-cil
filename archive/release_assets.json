@@ -1,0 +1,16 @@
+[
+  {
+    "name": "features.tar.gz",
+    "bytes": 281317612,
+    "sha256": "f6bddfe77dd9b0d6b5b25616fe4832afe2e1e67a4c94e94949e5f6ca02690ac7",
+    "destination": "release_features",
+    "url": "https://github.com/XHY2222/clip-based-cil/releases/download/snapshot-20261201/features.tar.gz"
+  },
+  {
+    "name": "snapshot-metadata.tar.gz",
+    "bytes": 39519336,
+    "sha256": "aec98a9ecd1c68f4f7d88260f32cdb1c09edb1d437379bf4ca4c189ffdbfcc4d",
+    "destination": "release_snapshot_metadata",
+    "url": "https://github.com/XHY2222/clip-based-cil/releases/download/snapshot-20261201/snapshot-metadata.tar.gz"
+  }
+]

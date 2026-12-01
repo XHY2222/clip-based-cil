@@ -1,0 +1,6 @@
+4 jobs, 4 slots
+done rc=0 results/ours_tap/val4_cifar224_e3_lr1e-2_bmu16.json
+done rc=0 results/ours_tap/val4_cifar224_e3_lr1e-2_bmu16_nores.json
+done rc=0 results/ours_tap/val4_imagenetr_e3_lr1e-2_bmu16.json
+done rc=0 results/ours_tap/val4_imagenetr_e3_lr1e-2_bmu16_nores.json
+ALL DONE

@@ -1,0 +1,8 @@
+6 jobs, 3 slots
+done rc=0 results/route3/cifar224/cls_E_full_sh0.2.json
+done rc=0 results/route3/cifar224/cls_E_full_sh1.0.json
+done rc=0 results/route3/cifar224/cls_E_full_sh0.05.json
+done rc=0 results/route3/imagenetr/cls_E_full_sh0.05.json
+done rc=0 results/route3/imagenetr/cls_E_full_sh0.2.json
+done rc=0 results/route3/imagenetr/cls_E_full_sh1.0.json
+ALL DONE

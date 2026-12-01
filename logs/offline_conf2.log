@@ -1,0 +1,90 @@
+
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.2.6 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+Traceback (most recent call last):  File "/user/xiaohuiyu/clip-based-cil/code/offline_conf2.py", line 1, in <module>
+    import json, os, torch, torch.nn.functional as F
+  File "/usr/local/lib/python3.12/dist-packages/torch/__init__.py", line 2248, in <module>
+    from torch import quantization as quantization  # usort: skip
+  File "/usr/local/lib/python3.12/dist-packages/torch/quantization/__init__.py", line 2, in <module>
+    from .fake_quantize import *  # noqa: F403
+  File "/usr/local/lib/python3.12/dist-packages/torch/quantization/fake_quantize.py", line 10, in <module>
+    from torch.ao.quantization.fake_quantize import (
+  File "/usr/local/lib/python3.12/dist-packages/torch/ao/quantization/__init__.py", line 12, in <module>
+    from .pt2e._numeric_debugger import (  # noqa: F401
+  File "/usr/local/lib/python3.12/dist-packages/torch/ao/quantization/pt2e/_numeric_debugger.py", line 9, in <module>
+    from torch.ao.quantization.pt2e.graph_utils import bfs_trace_with_node_process
+  File "/usr/local/lib/python3.12/dist-packages/torch/ao/quantization/pt2e/graph_utils.py", line 9, in <module>
+    from torch.export import ExportedProgram
+  File "/usr/local/lib/python3.12/dist-packages/torch/export/__init__.py", line 60, in <module>
+    from .decomp_utils import CustomDecompTable
+  File "/usr/local/lib/python3.12/dist-packages/torch/export/decomp_utils.py", line 5, in <module>
+    from torch._export.utils import (
+  File "/usr/local/lib/python3.12/dist-packages/torch/_export/__init__.py", line 48, in <module>
+    from .wrappers import _wrap_submodules
+  File "/usr/local/lib/python3.12/dist-packages/torch/_export/wrappers.py", line 7, in <module>
+    from torch._higher_order_ops.flat_apply import (
+  File "/usr/local/lib/python3.12/dist-packages/torch/_higher_order_ops/__init__.py", line 1, in <module>
+    from torch._higher_order_ops._invoke_quant import (
+  File "/usr/local/lib/python3.12/dist-packages/torch/_higher_order_ops/_invoke_quant.py", line 8, in <module>
+    from torch._higher_order_ops.base_hop import BaseHOP, FunctionWithNoFreeVars
+  File "/usr/local/lib/python3.12/dist-packages/torch/_higher_order_ops/base_hop.py", line 12, in <module>
+    from torch._subclasses.functional_tensor import disable_functional_mode
+  File "/usr/local/lib/python3.12/dist-packages/torch/_subclasses/functional_tensor.py", line 46, in <module>
+    class FunctionalTensor(torch.Tensor):
+  File "/usr/local/lib/python3.12/dist-packages/torch/_subclasses/functional_tensor.py", line 279, in FunctionalTensor
+    cpu = _conversion_method_template(device=torch.device("cpu"))
+/usr/local/lib/python3.12/dist-packages/torch/_subclasses/functional_tensor.py:279: UserWarning: Failed to initialize NumPy: 
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.2.6 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+ (Triggered internally at /opt/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:81.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+Offline check (val split 0): does the extra confusion / margin loss of compressed stats vs full cov concentrate on similar classes?
+topK = share of added confusion mass on each class K=5 nearest neighbours (random expectation K/(C-1)); pair = Spearman(similarity, added confusion) over ordered pairs; mrg_* = Spearman(per-class margin drop, x)
+cifar224 full-cov baseline: offdiag confusion per class=0.170 | prot topK share=0.544 | txt topK share=0.501
+cifar224  A       1024B meanmrgdrop=+0.061 added=0.070 | prot topK=0.481(rand 0.051) pair=+0.09 | txt topK=0.393(rand 0.051) pair=+0.05 | on pairs already confused in full=0.413 (those pairs=0.055 of offdiag) | rel_prot_nn1=-0.38 rel_fullmargin=+0.30 mrg_prot_nn1=-0.53 mrg_txt_nn1=-0.33 mrg_fullmargin=+0.47 mrg_D=-0.04
+cifar224  A       2048B meanmrgdrop=+0.017 added=0.050 | prot topK=0.504(rand 0.051) pair=+0.05 | txt topK=0.367(rand 0.051) pair=+0.03 | on pairs already confused in full=0.403 (those pairs=0.055 of offdiag) | rel_prot_nn1=-0.58 rel_fullmargin=+0.55 mrg_prot_nn1=-0.55 mrg_txt_nn1=-0.34 mrg_fullmargin=+0.51 mrg_D=-0.09
+cifar224  A       4096B meanmrgdrop=+0.006 added=0.038 | prot topK=0.487(rand 0.051) pair=+0.02 | txt topK=0.346(rand 0.051) pair=+0.01 | on pairs already confused in full=0.377 (those pairs=0.055 of offdiag) | rel_prot_nn1=-0.48 rel_fullmargin=+0.43 mrg_prot_nn1=-0.54 mrg_txt_nn1=-0.31 mrg_fullmargin=+0.50 mrg_D=-0.13
+cifar224  A       8192B meanmrgdrop=+0.012 added=0.029 | prot topK=0.514(rand 0.051) pair=+0.01 | txt topK=0.389(rand 0.051) pair=+0.01 | on pairs already confused in full=0.403 (those pairs=0.055 of offdiag) | rel_prot_nn1=-0.36 rel_fullmargin=+0.33 mrg_prot_nn1=-0.46 mrg_txt_nn1=-0.25 mrg_fullmargin=+0.44 mrg_D=-0.08
+cifar224  B       1024B meanmrgdrop=+0.082 added=0.074 | prot topK=0.458(rand 0.051) pair=+0.09 | txt topK=0.398(rand 0.051) pair=+0.06 | on pairs already confused in full=0.377 (those pairs=0.055 of offdiag) | rel_prot_nn1=-0.38 rel_fullmargin=+0.30 mrg_prot_nn1=-0.51 mrg_txt_nn1=-0.32 mrg_fullmargin=+0.45 mrg_D=-0.10
+cifar224  B       2048B meanmrgdrop=+0.020 added=0.048 | prot topK=0.502(rand 0.051) pair=+0.04 | txt topK=0.386(rand 0.051) pair=+0.02 | on pairs already confused in full=0.402 (those pairs=0.055 of offdiag) | rel_prot_nn1=-0.58 rel_fullmargin=+0.56 mrg_prot_nn1=-0.56 mrg_txt_nn1=-0.32 mrg_fullmargin=+0.53 mrg_D=-0.12
+cifar224  B       4096B meanmrgdrop=+0.014 added=0.036 | prot topK=0.456(rand 0.051) pair=+0.01 | txt topK=0.328(rand 0.051) pair=-0.00 | on pairs already confused in full=0.361 (those pairs=0.055 of offdiag) | rel_prot_nn1=-0.50 rel_fullmargin=+0.49 mrg_prot_nn1=-0.54 mrg_txt_nn1=-0.31 mrg_fullmargin=+0.53 mrg_D=-0.15
+cifar224  B       8192B meanmrgdrop=+0.036 added=0.031 | prot topK=0.513(rand 0.051) pair=+0.02 | txt topK=0.378(rand 0.051) pair=+0.01 | on pairs already confused in full=0.391 (those pairs=0.055 of offdiag) | rel_prot_nn1=-0.41 rel_fullmargin=+0.39 mrg_prot_nn1=-0.51 mrg_txt_nn1=-0.24 mrg_fullmargin=+0.51 mrg_D=-0.15
+cifar224  Chead   1024B meanmrgdrop=+0.166 added=0.066 | prot topK=0.508(rand 0.051) pair=+0.08 | txt topK=0.438(rand 0.051) pair=+0.06 | on pairs already confused in full=0.468 (those pairs=0.055 of offdiag) | rel_prot_nn1=-0.25 rel_fullmargin=+0.16 mrg_prot_nn1=-0.53 mrg_txt_nn1=-0.30 mrg_fullmargin=+0.47 mrg_D=+0.00
+cifar224  Chead   2048B meanmrgdrop=+0.068 added=0.046 | prot topK=0.474(rand 0.051) pair=+0.05 | txt topK=0.353(rand 0.051) pair=+0.03 | on pairs already confused in full=0.448 (those pairs=0.055 of offdiag) | rel_prot_nn1=-0.39 rel_fullmargin=+0.31 mrg_prot_nn1=-0.52 mrg_txt_nn1=-0.21 mrg_fullmargin=+0.48 mrg_D=-0.02
+cifar224  Chead   4096B meanmrgdrop=+0.027 added=0.036 | prot topK=0.453(rand 0.051) pair=+0.02 | txt topK=0.337(rand 0.051) pair=-0.01 | on pairs already confused in full=0.403 (those pairs=0.055 of offdiag) | rel_prot_nn1=-0.55 rel_fullmargin=+0.54 mrg_prot_nn1=-0.51 mrg_txt_nn1=-0.21 mrg_fullmargin=+0.51 mrg_D=-0.16
+cifar224  Chead   8192B meanmrgdrop=+0.040 added=0.034 | prot topK=0.500(rand 0.051) pair=+0.04 | txt topK=0.371(rand 0.051) pair=+0.02 | on pairs already confused in full=0.400 (those pairs=0.055 of offdiag) | rel_prot_nn1=-0.53 rel_fullmargin=+0.54 mrg_prot_nn1=-0.53 mrg_txt_nn1=-0.21 mrg_fullmargin=+0.55 mrg_D=-0.14
+cifar224  Cmd     1024B meanmrgdrop=+0.174 added=0.072 | prot topK=0.506(rand 0.051) pair=+0.09 | txt topK=0.428(rand 0.051) pair=+0.06 | on pairs already confused in full=0.448 (those pairs=0.055 of offdiag) | rel_prot_nn1=-0.22 rel_fullmargin=+0.15 mrg_prot_nn1=-0.51 mrg_txt_nn1=-0.26 mrg_fullmargin=+0.46 mrg_D=-0.00
+cifar224  Cmd     2048B meanmrgdrop=+0.072 added=0.050 | prot topK=0.450(rand 0.051) pair=+0.06 | txt topK=0.382(rand 0.051) pair=+0.04 | on pairs already confused in full=0.398 (those pairs=0.055 of offdiag) | rel_prot_nn1=-0.43 rel_fullmargin=+0.37 mrg_prot_nn1=-0.53 mrg_txt_nn1=-0.23 mrg_fullmargin=+0.48 mrg_D=+0.00
+cifar224  Cmd     4096B meanmrgdrop=+0.018 added=0.035 | prot topK=0.463(rand 0.051) pair=+0.02 | txt topK=0.379(rand 0.051) pair=-0.00 | on pairs already confused in full=0.384 (those pairs=0.055 of offdiag) | rel_prot_nn1=-0.56 rel_fullmargin=+0.53 mrg_prot_nn1=-0.56 mrg_txt_nn1=-0.25 mrg_fullmargin=+0.53 mrg_D=-0.08
+cifar224  Cmd     8192B meanmrgdrop=+0.029 added=0.035 | prot topK=0.486(rand 0.051) pair=+0.03 | txt topK=0.395(rand 0.051) pair=+0.01 | on pairs already confused in full=0.407 (those pairs=0.055 of offdiag) | rel_prot_nn1=-0.59 rel_fullmargin=+0.58 mrg_prot_nn1=-0.57 mrg_txt_nn1=-0.25 mrg_fullmargin=+0.57 mrg_D=-0.05
+imagenetr full-cov baseline: offdiag confusion per class=0.204 | prot topK share=0.416 | txt topK share=0.332
+imagenetr A       1024B meanmrgdrop=-0.323 added=0.102 | prot topK=0.377(rand 0.025) pair=+0.01 | txt topK=0.273(rand 0.025) pair=-0.00 | on pairs already confused in full=0.086 (those pairs=0.010 of offdiag) | rel_prot_nn1=-0.18 rel_fullmargin=+0.26 mrg_prot_nn1=-0.10 mrg_txt_nn1=+0.07 mrg_fullmargin=+0.12 mrg_D=-0.06
+imagenetr A       2048B meanmrgdrop=-0.323 added=0.078 | prot topK=0.397(rand 0.025) pair=+0.01 | txt topK=0.300(rand 0.025) pair=+0.01 | on pairs already confused in full=0.116 (those pairs=0.010 of offdiag) | rel_prot_nn1=-0.20 rel_fullmargin=+0.32 mrg_prot_nn1=-0.09 mrg_txt_nn1=+0.08 mrg_fullmargin=+0.11 mrg_D=+0.05
+imagenetr A       4096B meanmrgdrop=-0.215 added=0.064 | prot topK=0.357(rand 0.025) pair=+0.01 | txt topK=0.256(rand 0.025) pair=-0.00 | on pairs already confused in full=0.121 (those pairs=0.010 of offdiag) | rel_prot_nn1=-0.08 rel_fullmargin=+0.19 mrg_prot_nn1=+0.00 mrg_txt_nn1=+0.05 mrg_fullmargin=+0.02 mrg_D=+0.05
+imagenetr A       8192B meanmrgdrop=-0.184 added=0.058 | prot topK=0.406(rand 0.025) pair=+0.01 | txt topK=0.343(rand 0.025) pair=-0.00 | on pairs already confused in full=0.095 (those pairs=0.010 of offdiag) | rel_prot_nn1=-0.02 rel_fullmargin=+0.16 mrg_prot_nn1=+0.03 mrg_txt_nn1=+0.15 mrg_fullmargin=+0.05 mrg_D=+0.19
+imagenetr B       1024B meanmrgdrop=-0.325 added=0.098 | prot topK=0.360(rand 0.025) pair=+0.01 | txt topK=0.274(rand 0.025) pair=-0.00 | on pairs already confused in full=0.070 (those pairs=0.010 of offdiag) | rel_prot_nn1=-0.19 rel_fullmargin=+0.29 mrg_prot_nn1=-0.11 mrg_txt_nn1=+0.07 mrg_fullmargin=+0.12 mrg_D=+0.02
+imagenetr B       2048B meanmrgdrop=-0.294 added=0.079 | prot topK=0.432(rand 0.025) pair=+0.01 | txt topK=0.330(rand 0.025) pair=+0.00 | on pairs already confused in full=0.122 (those pairs=0.010 of offdiag) | rel_prot_nn1=-0.20 rel_fullmargin=+0.34 mrg_prot_nn1=-0.11 mrg_txt_nn1=+0.06 mrg_fullmargin=+0.14 mrg_D=+0.07
+imagenetr B       4096B meanmrgdrop=-0.207 added=0.066 | prot topK=0.400(rand 0.025) pair=+0.01 | txt topK=0.288(rand 0.025) pair=+0.00 | on pairs already confused in full=0.108 (those pairs=0.010 of offdiag) | rel_prot_nn1=-0.10 rel_fullmargin=+0.25 mrg_prot_nn1=-0.03 mrg_txt_nn1=+0.08 mrg_fullmargin=+0.07 mrg_D=+0.18
+imagenetr B       8192B meanmrgdrop=-0.185 added=0.051 | prot topK=0.380(rand 0.025) pair=+0.00 | txt topK=0.348(rand 0.025) pair=-0.00 | on pairs already confused in full=0.122 (those pairs=0.010 of offdiag) | rel_prot_nn1=-0.15 rel_fullmargin=+0.26 mrg_prot_nn1=-0.03 mrg_txt_nn1=+0.08 mrg_fullmargin=+0.05 mrg_D=+0.21
+imagenetr Chead   1024B meanmrgdrop=-0.124 added=0.093 | prot topK=0.382(rand 0.025) pair=+0.01 | txt topK=0.311(rand 0.025) pair=+0.00 | on pairs already confused in full=0.059 (those pairs=0.010 of offdiag) | rel_prot_nn1=-0.15 rel_fullmargin=+0.17 mrg_prot_nn1=-0.14 mrg_txt_nn1=+0.09 mrg_fullmargin=+0.14 mrg_D=+0.03
+imagenetr Chead   2048B meanmrgdrop=-0.219 added=0.070 | prot topK=0.390(rand 0.025) pair=+0.01 | txt topK=0.319(rand 0.025) pair=+0.01 | on pairs already confused in full=0.086 (those pairs=0.010 of offdiag) | rel_prot_nn1=-0.10 rel_fullmargin=+0.26 mrg_prot_nn1=-0.04 mrg_txt_nn1=+0.14 mrg_fullmargin=+0.10 mrg_D=-0.02
+imagenetr Chead   4096B meanmrgdrop=-0.205 added=0.062 | prot topK=0.345(rand 0.025) pair=+0.00 | txt topK=0.315(rand 0.025) pair=-0.00 | on pairs already confused in full=0.081 (those pairs=0.010 of offdiag) | rel_prot_nn1=-0.11 rel_fullmargin=+0.27 mrg_prot_nn1=+0.00 mrg_txt_nn1=+0.11 mrg_fullmargin=+0.11 mrg_D=-0.01
+imagenetr Chead   8192B meanmrgdrop=-0.200 added=0.054 | prot topK=0.413(rand 0.025) pair=+0.00 | txt topK=0.408(rand 0.025) pair=+0.00 | on pairs already confused in full=0.113 (those pairs=0.010 of offdiag) | rel_prot_nn1=-0.12 rel_fullmargin=+0.32 mrg_prot_nn1=-0.00 mrg_txt_nn1=+0.17 mrg_fullmargin=+0.13 mrg_D=+0.15
+imagenetr Cmd     1024B meanmrgdrop=-0.131 added=0.096 | prot topK=0.344(rand 0.025) pair=+0.01 | txt topK=0.253(rand 0.025) pair=+0.00 | on pairs already confused in full=0.054 (those pairs=0.010 of offdiag) | rel_prot_nn1=-0.15 rel_fullmargin=+0.18 mrg_prot_nn1=-0.13 mrg_txt_nn1=+0.09 mrg_fullmargin=+0.17 mrg_D=+0.01
+imagenetr Cmd     2048B meanmrgdrop=-0.189 added=0.070 | prot topK=0.332(rand 0.025) pair=+0.00 | txt topK=0.266(rand 0.025) pair=+0.00 | on pairs already confused in full=0.053 (those pairs=0.010 of offdiag) | rel_prot_nn1=-0.11 rel_fullmargin=+0.27 mrg_prot_nn1=-0.04 mrg_txt_nn1=+0.13 mrg_fullmargin=+0.12 mrg_D=+0.06
+imagenetr Cmd     4096B meanmrgdrop=-0.157 added=0.064 | prot topK=0.349(rand 0.025) pair=+0.00 | txt topK=0.254(rand 0.025) pair=+0.00 | on pairs already confused in full=0.098 (those pairs=0.010 of offdiag) | rel_prot_nn1=-0.04 rel_fullmargin=+0.16 mrg_prot_nn1=-0.01 mrg_txt_nn1=+0.07 mrg_fullmargin=+0.07 mrg_D=+0.06
+imagenetr Cmd     8192B meanmrgdrop=-0.156 added=0.056 | prot topK=0.368(rand 0.025) pair=+0.00 | txt topK=0.265(rand 0.025) pair=+0.00 | on pairs already confused in full=0.079 (those pairs=0.010 of offdiag) | rel_prot_nn1=-0.08 rel_fullmargin=+0.29 mrg_prot_nn1=-0.01 mrg_txt_nn1=+0.13 mrg_fullmargin=+0.13 mrg_D=+0.22

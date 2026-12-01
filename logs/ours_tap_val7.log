@@ -1,0 +1,5 @@
+3 jobs, 4 slots
+done rc=0 results/ours_tap/val7_cifar224_whiten_sr128_b1k.json
+done rc=0 results/ours_tap/val7_cifar224_whiten_sr32.json
+done rc=0 results/ours_tap/val7_cifar224_whiten_sr64.json
+ALL DONE
